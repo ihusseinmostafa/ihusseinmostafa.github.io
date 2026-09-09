@@ -1,0 +1,545 @@
+<title>Hussein Mostafa</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+  :root{
+    --bg:#F0F4F1;
+    --surface:#FFFFFF;
+    --surface-2:#E7EDE8;
+    --surface-3:#DCE5DF;
+    --ink:#131A16;
+    --muted:#54615A;
+    --border:#D6DED7;
+    --teal:#124A42;
+    --teal-strong:#0D3833;
+    --teal-tint:#E4EEEB;
+    --gold:#A6752E;
+    --gold-strong:#8A5F23;
+    --gold-soft:#F1E4C9;
+    --focus:#2E7D6E;
+    --shadow-sm: 0 1px 2px rgba(15,30,25,.07);
+    --shadow-md: 0 10px 28px -14px rgba(15,30,25,.28);
+    --shadow-lg: 0 24px 60px -24px rgba(15,30,25,.35);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0C1614;
+      --surface:#12211E;
+      --surface-2:#182C27;
+      --surface-3:#20372F;
+      --ink:#EAEFEB;
+      --muted:#9CADA3;
+      --border:#28382F;
+      --teal:#4CB69C;
+      --teal-strong:#6FCDB4;
+      --teal-tint:#16302A;
+      --gold:#E0AC5C;
+      --gold-strong:#F0C077;
+      --gold-soft:#2B2312;
+      --focus:#5FCBB0;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,.5);
+      --shadow-md: 0 14px 32px -16px rgba(0,0,0,.6);
+      --shadow-lg: 0 30px 70px -26px rgba(0,0,0,.7);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0C1614; --surface:#12211E; --surface-2:#182C27; --surface-3:#20372F;
+    --ink:#EAEFEB; --muted:#9CADA3; --border:#28382F;
+    --teal:#4CB69C; --teal-strong:#6FCDB4; --teal-tint:#16302A;
+    --gold:#E0AC5C; --gold-strong:#F0C077; --gold-soft:#2B2312; --focus:#5FCBB0;
+    --shadow-sm: 0 1px 2px rgba(0,0,0,.5);
+    --shadow-md: 0 14px 32px -16px rgba(0,0,0,.6);
+    --shadow-lg: 0 30px 70px -26px rgba(0,0,0,.7);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{animation:none !important; transition:none !important;} }
+
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:'Karla',system-ui,-apple-system,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Amiri',Georgia,serif; text-wrap:balance; margin:0;}
+  a{color:inherit;}
+  ::selection{background:var(--gold-soft); color:var(--ink);}
+  :focus-visible{outline:2px solid var(--focus); outline-offset:3px;}
+  img,svg{display:block;}
+
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.15em;
+    text-transform:uppercase; color:var(--gold-strong); font-weight:500;
+    display:inline-flex; align-items:center; gap:8px;
+  }
+  .eyebrow::before{content:""; width:16px; height:1px; background:var(--gold);}
+
+  .wrap{max-width:980px; margin:0 auto; padding:0 28px;}
+  .prose{max-width:640px;}
+
+  .reveal{opacity:0; transform:translateY(14px); transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1; transform:none;}
+
+  /* ---- pulse motif ---- */
+  .pulse path{fill:none; stroke:var(--gold); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round;}
+
+  /* ---- header ---- */
+  .site-header{
+    position:sticky; top:0; z-index:40;
+    background:color-mix(in srgb, var(--bg) 86%, transparent);
+    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid transparent;
+    transition:border-color .25s ease, box-shadow .25s ease;
+  }
+  .site-header.scrolled{border-bottom-color:var(--border); box-shadow:var(--shadow-sm);}
+  .nav{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; padding:16px 0;}
+  .brand{display:flex; align-items:center; gap:10px; font-family:'Amiri',serif; font-size:1.08rem; font-weight:700; text-decoration:none;}
+  .brand .mark{
+    width:30px; height:30px; border-radius:50%; border:1px solid var(--gold);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Amiri',serif; font-size:.85rem; color:var(--gold-strong);
+  }
+  .navlinks{display:flex; gap:26px; font-size:.88rem; font-weight:600;}
+  .navlinks a{text-decoration:none; color:var(--muted); position:relative; padding:4px 0;}
+  .navlinks a:hover{color:var(--teal-strong);}
+  .nav-cta{
+    font-family:'Karla',sans-serif; font-weight:700; font-size:.86rem;
+    background:var(--teal); color:#F4FBF8; padding:9px 16px; border-radius:3px; text-decoration:none;
+  }
+
+  /* ---- hero ---- */
+  .hero{padding:64px 0 52px; position:relative; overflow:hidden;}
+  .hero-bg{position:absolute; inset:-20% -10% auto -10%; height:480px; z-index:-1; opacity:.5;}
+  .hero .ar-name{font-family:'Amiri',serif; font-style:italic; font-size:1.15rem; color:var(--muted); margin-top:8px; direction:rtl;}
+  .hero h1{font-size:clamp(2.5rem, 5.6vw, 3.9rem); line-height:1.04; margin-top:16px;}
+  .hero .role{font-weight:700; font-size:clamp(1.05rem,2.2vw,1.28rem); color:var(--teal-strong); margin-top:12px;}
+  .hero p.lede{margin-top:20px; font-size:1.1rem; line-height:1.7; color:var(--muted); max-width:600px;}
+  .cta-row{display:flex; gap:14px; margin-top:32px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px; padding:13px 22px; border-radius:3px;
+    font-family:'Karla',sans-serif; font-weight:700; font-size:.94rem; text-decoration:none;
+    border:1px solid transparent; cursor:pointer; transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .btn-primary{background:var(--teal); color:#F4FBF8;}
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:var(--shadow-md);}
+  .btn-ghost{background:transparent; border-color:var(--border); color:var(--ink);}
+  .btn-ghost:hover{border-color:var(--teal-strong); color:var(--teal-strong); transform:translateY(-2px);}
+
+  /* ---- facts bar ---- */
+  .facts{
+    margin-top:48px; display:grid; grid-template-columns:repeat(4,1fr); gap:1px;
+    background:var(--border); border:1px solid var(--border); border-radius:6px; overflow:hidden;
+  }
+  .fact{background:var(--surface); padding:18px 20px;}
+  .fact .k{font-family:'IBM Plex Mono',monospace; font-size:.66rem; text-transform:uppercase; letter-spacing:.09em; color:var(--muted);}
+  .fact .v{font-weight:700; font-size:1rem; margin-top:6px;}
+
+  /* ---- section shell ---- */
+  section{padding:64px 0;}
+  .divider{border:none; border-top:1px solid var(--border); margin:0;}
+  .head{margin-bottom:34px;}
+  .head h2{font-size:1.9rem; margin-top:8px;}
+  .head .sub{color:var(--muted); margin-top:10px; max-width:540px; line-height:1.6;}
+
+  /* ---- about ---- */
+  .about-grid{display:grid; grid-template-columns:200px 1fr; gap:40px; align-items:start;}
+  .monogram{
+    width:172px; height:172px; border-radius:50%; border:1px solid var(--border);
+    background:linear-gradient(160deg, var(--teal-tint), var(--surface));
+    display:flex; align-items:center; justify-content:center; box-shadow:var(--shadow-md);
+    position:relative;
+  }
+  .monogram::after{
+    content:""; position:absolute; inset:12px; border:1px solid var(--gold); border-radius:50%; opacity:.55;
+  }
+  .monogram span{font-family:'Amiri',serif; font-size:2.6rem; font-weight:700; color:var(--teal-strong);}
+  .about-grid p{line-height:1.8; color:var(--ink); font-size:1.03rem;}
+  .about-grid p + p{margin-top:15px;}
+  .pull{
+    margin-top:22px; padding-left:18px; border-left:2px solid var(--gold);
+    font-family:'Amiri',serif; font-style:italic; font-size:1.12rem; color:var(--teal-strong); line-height:1.6;
+  }
+
+  /* ---- services ---- */
+  .services{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px;}
+  .svc{
+    background:var(--surface); border:1px solid var(--border); border-radius:6px;
+    padding:26px 22px; box-shadow:var(--shadow-sm); transition:box-shadow .2s ease, transform .2s ease;
+  }
+  .svc:hover{box-shadow:var(--shadow-md); transform:translateY(-3px);}
+  .svc .icon{
+    width:44px; height:44px; border-radius:50%; background:var(--teal-tint);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .svc svg{width:22px; height:22px; stroke:var(--teal-strong); fill:none; stroke-width:1.7;}
+  .svc h3{font-family:'Karla',sans-serif; font-weight:700; font-size:1.04rem; margin-top:16px;}
+  .svc p{color:var(--muted); font-size:.93rem; line-height:1.6; margin-top:8px;}
+  .svc-note{
+    margin-top:22px; font-size:.88rem; color:var(--muted); line-height:1.6;
+    background:var(--surface-2); border-radius:6px; padding:14px 18px;
+    border-left:2px solid var(--gold);
+  }
+
+  .served{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px;}
+  .served span{
+    font-family:'IBM Plex Mono',monospace; font-size:.76rem; padding:7px 13px;
+    border:1px solid var(--border); border-radius:20px; color:var(--muted);
+  }
+
+  /* ---- credentials ---- */
+  .cred-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px;}
+  .cred-card{
+    background:var(--surface); border:1px solid var(--border); border-radius:6px; padding:22px;
+    display:flex; flex-direction:column; gap:14px; box-shadow:var(--shadow-sm);
+  }
+  .cred-top{display:flex; justify-content:space-between; align-items:flex-start; gap:10px;}
+  .seal{
+    width:36px; height:36px; border-radius:50%; border:1px solid var(--gold);
+    display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  }
+  .seal svg{width:17px; height:17px; stroke:var(--gold-strong); fill:none; stroke-width:1.8;}
+  .cred-card .name{font-weight:700; font-size:1rem; line-height:1.4;}
+  .cred-card .org{color:var(--muted); font-size:.86rem; margin-top:4px;}
+  .tag{
+    font-family:'IBM Plex Mono',monospace; font-size:.66rem; letter-spacing:.08em; text-transform:uppercase;
+    padding:5px 10px; border-radius:2px; white-space:nowrap; height:fit-content;
+  }
+  .tag-done{background:var(--gold-soft); color:var(--gold-strong);}
+  .tag-progress{background:var(--teal-tint); color:var(--teal-strong); border:1px solid var(--teal-strong);}
+  .tag-ongoing{background:var(--surface-2); color:var(--muted); border:1px solid var(--border);}
+
+  /* ---- faq ---- */
+  .faq{display:flex; flex-direction:column; border-top:1px solid var(--border);}
+  .faq-item{border-bottom:1px solid var(--border);}
+  .faq-q{
+    width:100%; text-align:left; background:none; border:none; cursor:pointer;
+    padding:20px 4px; display:flex; justify-content:space-between; align-items:center; gap:16px;
+    font-family:'Karla',sans-serif; font-weight:700; font-size:1rem; color:var(--ink);
+  }
+  .faq-q .plus{
+    width:22px; height:22px; flex-shrink:0; position:relative;
+  }
+  .faq-q .plus::before, .faq-q .plus::after{
+    content:""; position:absolute; background:var(--teal-strong); top:50%; left:50%; transform:translate(-50%,-50%);
+  }
+  .faq-q .plus::before{width:14px; height:1.6px;}
+  .faq-q .plus::after{width:1.6px; height:14px; transition:transform .2s ease;}
+  .faq-item.open .plus::after{transform:translate(-50%,-50%) rotate(90deg) scaleX(0);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .25s ease;}
+  .faq-a p{padding:0 4px 20px; color:var(--muted); line-height:1.65; font-size:.95rem; max-width:600px;}
+
+  /* ---- contact ---- */
+  .contact-grid{display:grid; grid-template-columns:1.1fr 1fr; gap:40px;}
+  .contact-card{background:var(--surface); border:1px solid var(--border); border-radius:6px; padding:26px; box-shadow:var(--shadow-sm);}
+  .contact-card .row{display:flex; align-items:center; justify-content:space-between; gap:10px; padding:11px 0; border-bottom:1px dashed var(--border);}
+  .contact-card .row:last-child{border-bottom:none;}
+  .contact-card .label{font-family:'IBM Plex Mono',monospace; font-size:.72rem; color:var(--muted); text-transform:uppercase; letter-spacing:.08em;}
+  .contact-card .value{font-weight:600; font-size:.94rem; text-align:right;}
+  .copybtn{
+    font-family:'IBM Plex Mono',monospace; font-size:.72rem; background:none;
+    border:1px solid var(--border); border-radius:2px; padding:5px 9px; cursor:pointer; color:var(--muted);
+  }
+  .copybtn:hover{color:var(--teal-strong); border-color:var(--teal-strong);}
+  .copybtn.copied{color:var(--teal-strong); border-color:var(--teal-strong);}
+
+  form{display:flex; flex-direction:column; gap:15px;}
+  .field label{display:block; font-size:.82rem; font-weight:600; margin-bottom:6px; color:var(--muted);}
+  .field input, .field select, .field textarea{
+    width:100%; padding:11px 13px; border:1px solid var(--border); border-radius:4px;
+    background:var(--surface); color:var(--ink); font-family:'Karla',sans-serif; font-size:.95rem;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{border-color:var(--teal-strong);}
+  .field textarea{resize:vertical; min-height:96px;}
+  .two-col{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  .form-note{font-size:.78rem; color:var(--muted); line-height:1.5;}
+
+  footer{padding:38px 0 48px; border-top:1px solid var(--border); display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap;}
+  footer .fen{font-size:.86rem; color:var(--muted);}
+  footer .far{font-family:'Amiri',serif; direction:rtl; color:var(--muted); font-size:.92rem;}
+
+  @media (max-width:760px){
+    .about-grid{grid-template-columns:1fr;}
+    .monogram{width:120px; height:120px;}
+    .monogram span{font-size:1.9rem;}
+    .contact-grid{grid-template-columns:1fr;}
+    .two-col{grid-template-columns:1fr;}
+    .navlinks{display:none;}
+    .facts{grid-template-columns:repeat(2,1fr);}
+  }
+</style>
+
+<header class="site-header" id="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="mark">ح</span>
+      Hussein Mostafa
+    </a>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="nav-cta" href="#contact">Get in Touch</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <svg class="hero-bg" viewBox="0 0 900 300" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 150 H320 L345 90 L370 210 L392 60 L412 190 L434 150 H900" fill="none" stroke="var(--gold)" stroke-width="1.4" opacity="0.35"/>
+    </svg>
+
+    <p class="eyebrow">Arabic &#8646; English &middot; Medical Interpreting</p>
+    <div class="ar-name">حسين مصطفى</div>
+    <h1>Hussein Mostafa</h1>
+    <p class="role">Arabic&ndash;English Medical Interpreter, Atlanta GA</p>
+    <p class="lede">Certified-track interpreter bridging Arabic-speaking patients and English-speaking care teams &mdash; in person across Atlanta, or by phone and video anywhere. Precise, HIPAA-aware, and calm in the exam room.</p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:husseinmostafa@husseinhusseinmostafa.work">Email Hussein</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/ihusseinmostafa/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
+
+    <div class="facts">
+      <div class="fact"><div class="k">Languages</div><div class="v">Arabic &middot; English</div></div>
+      <div class="fact"><div class="k">Based In</div><div class="v">Atlanta, GA</div></div>
+      <div class="fact"><div class="k">Modes</div><div class="v">In-Person &middot; OPI &middot; VRI</div></div>
+      <div class="fact"><div class="k">Certification</div><div class="v">CCHI/NBCMI &mdash; In Progress</div></div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <section id="about" class="wrap reveal">
+    <div class="head">
+      <p class="eyebrow">About</p>
+      <h2>A native Arabic speaker, trained to make sure people are understood</h2>
+    </div>
+    <div class="about-grid">
+      <div class="monogram" aria-hidden="true"><span>حم</span></div>
+      <div>
+        <p>I'm based in Atlanta, Georgia, building a career as a professional medical interpreter after several years coaching physical education and gymnastics &mdash; work that trained me to read a room, stay steady under pressure, and check that instructions actually landed, not just that they were said.</p>
+        <p>I'm now applying that to the exam room and the phone line: completing my CCHI/NBCMI certification, studying medical terminology systematically, and building interpreting hours through volunteer programs alongside the coursework.</p>
+        <p class="pull">Every Arabic-speaking patient I work with should leave understanding their care as clearly as an English speaker would.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <section id="services" class="wrap reveal">
+    <div class="head">
+      <p class="eyebrow">Services</p>
+      <h2>Interpreting, however your care team needs it</h2>
+      <p class="sub">Arabic&ndash;English medical interpretation for clinics, hospitals, and telehealth providers.</p>
+    </div>
+
+    <div class="services">
+      <div class="svc">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3a4 4 0 0 0-4 4v4a4 4 0 0 0 8 0V7a4 4 0 0 0-4-4Z"/><path d="M5 11v1a7 7 0 0 0 14 0v-1"/><path d="M12 19v3"/></svg></div>
+        <h3>In-Person</h3>
+        <p>On-site interpreting for appointments, intake, and procedures across the greater Atlanta area.</p>
+      </div>
+      <div class="svc">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2c1 3 3 5 6 6l2-2 5 2v2c0 1-1 2-2 2C11 20 4 13 4 5Z"/></svg></div>
+        <h3>Phone (OPI)</h3>
+        <p>On-demand over-the-phone interpreting for clinics and call centers, available on short notice.</p>
+      </div>
+      <div class="svc">
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="m22 8-6 4 6 4V8Z"/></svg></div>
+        <h3>Video (VRI)</h3>
+        <p>Remote video interpreting for telehealth visits and virtual care coordination.</p>
+      </div>
+    </div>
+
+    <p class="svc-note">Currently building formal caseload hours through volunteer interpreting (Tarjimly, Care to Translate) alongside certification study &mdash; happy to discuss experience level directly.</p>
+
+    <div class="served" aria-label="Areas served">
+      <span>Atlanta</span><span>Sandy Springs</span><span>Decatur</span><span>Marietta</span><span>Remote &ndash; Nationwide (OPI/VRI)</span>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <section id="credentials" class="wrap reveal">
+    <div class="head">
+      <p class="eyebrow">Credentials</p>
+      <h2>Certifications &amp; training</h2>
+    </div>
+    <div class="cred-grid">
+      <div class="cred-card">
+        <div class="cred-top">
+          <div class="seal"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <span class="tag tag-done">Completed</span>
+        </div>
+        <div>
+          <div class="name">HIPAA &amp; Privacy Law</div>
+          <div class="org">University of Pennsylvania &middot; Coursera</div>
+        </div>
+      </div>
+      <div class="cred-card">
+        <div class="cred-top">
+          <div class="seal"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8l7-5 7 5M5 8v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8"/></svg></div>
+          <span class="tag tag-progress">In Progress</span>
+        </div>
+        <div>
+          <div class="name">CCHI / NBCMI Medical Interpreter Certification</div>
+          <div class="org">Certification Commission for Healthcare Interpreters</div>
+        </div>
+      </div>
+      <div class="cred-card">
+        <div class="cred-top">
+          <div class="seal"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div>
+          <span class="tag tag-ongoing">Ongoing</span>
+        </div>
+        <div>
+          <div class="name">Medical Terminology Study</div>
+          <div class="org">Cardiovascular &amp; respiratory systems, structured review</div>
+        </div>
+      </div>
+      <div class="cred-card">
+        <div class="cred-top">
+          <div class="seal"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <span class="tag tag-ongoing">Building Experience</span>
+        </div>
+        <div>
+          <div class="name">Volunteer Medical Interpreting</div>
+          <div class="org">Tarjimly &middot; Care to Translate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <section id="faq" class="wrap reveal">
+    <div class="head">
+      <p class="eyebrow">FAQ</p>
+      <h2>What care teams usually ask</h2>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q"><span>Are you certified?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>I'm currently completing CCHI/NBCMI certification and have completed HIPAA &amp; Privacy Law training through the University of Pennsylvania. I'm upfront about where I am in that process with any organization I work with.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Do you handle confidential patient information appropriately?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>Yes &mdash; HIPAA and privacy-law training is completed, and I follow standard interpreter confidentiality practice on every assignment.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>What's your availability?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>I'm building my caseload now, so availability is flexible &mdash; reach out with your scheduling needs and I'll confirm directly.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Can you interpret remotely for telehealth visits?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>Yes, over the phone (OPI) or video (VRI), in addition to in-person interpreting across the Atlanta area.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <section id="contact" class="wrap reveal">
+    <div class="head">
+      <p class="eyebrow">Contact</p>
+      <h2>Get in touch</h2>
+      <p class="sub">For interpreting requests, agency partnerships, or questions &mdash; reach out directly or send the form below.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="row"><span class="label">Email</span><span class="value" id="email-value">husseinmostafa@husseinhusseinmostafa.work</span></div>
+        <div class="row"><span class="label">Location</span><span class="value">Atlanta, GA &middot; Remote by phone/video</span></div>
+        <div class="row"><span class="label">LinkedIn</span><span class="value"><a href="https://www.linkedin.com/in/ihusseinmostafa/" target="_blank" rel="noopener">/in/ihusseinmostafa</a></span></div>
+        <div class="row"><span class="label">Languages</span><span class="value">Arabic (native) &middot; English</span></div>
+        <div style="margin-top:18px;"><button class="copybtn" id="copy-email" type="button">Copy email address</button></div>
+      </div>
+
+      <form id="inquiry-form">
+        <div class="two-col">
+          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" required /></div>
+          <div class="field"><label for="f-org">Organization</label><input id="f-org" name="org" type="text" placeholder="Clinic, hospital, agency" /></div>
+        </div>
+        <div class="field"><label for="f-email">Your email</label><input id="f-email" name="email" type="email" required /></div>
+        <div class="field">
+          <label for="f-mode">Preferred interpreting mode</label>
+          <select id="f-mode" name="mode">
+            <option>In-Person</option><option>Phone (OPI)</option><option>Video (VRI)</option><option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" required placeholder="What you need interpreted, and when."></textarea></div>
+        <button class="btn btn-primary" type="submit" style="align-self:flex-start;">Send via Email</button>
+        <p class="form-note">This opens your email app with the message pre-filled to husseinmostafa@husseinhusseinmostafa.work &mdash; nothing is sent until you hit send there.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="wrap">
+    <span class="fen">Hussein Mostafa &middot; Arabic&ndash;English Medical Interpreter &middot; Atlanta, GA</span>
+    <span class="far">مترجم طبي فوري — عربي / إنجليزي</span>
+  </footer>
+</main>
+
+<script>
+  (function(){
+    var header = document.getElementById('site-header');
+    window.addEventListener('scroll', function(){
+      header.classList.toggle('scrolled', window.scrollY > 8);
+    });
+
+    var copyBtn = document.getElementById('copy-email');
+    var emailVal = document.getElementById('email-value').textContent.trim();
+    copyBtn.addEventListener('click', function(){
+      function done(){
+        copyBtn.textContent = 'Copied';
+        copyBtn.classList.add('copied');
+        setTimeout(function(){ copyBtn.textContent = 'Copy email address'; copyBtn.classList.remove('copied'); }, 1800);
+      }
+      try{
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(emailVal).then(done).catch(function(){});
+        }
+      }catch(e){}
+    });
+
+    var form = document.getElementById('inquiry-form');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('f-name').value.trim();
+      var org = document.getElementById('f-org').value.trim();
+      var email = document.getElementById('f-email').value.trim();
+      var mode = document.getElementById('f-mode').value;
+      var msg = document.getElementById('f-msg').value.trim();
+      var subject = 'Interpreting Inquiry from ' + (name || 'Website Visitor');
+      var bodyLines = ['Name: ' + name, 'Organization: ' + (org || '-'), 'Reply-to email: ' + email, 'Preferred mode: ' + mode, '', msg];
+      var mailto = 'mailto:husseinmostafa@husseinhusseinmostafa.work?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyLines.join('\n'));
+      window.location.href = mailto;
+    });
+
+    document.querySelectorAll('.faq-item').forEach(function(item){
+      var btn = item.querySelector('.faq-q');
+      var ans = item.querySelector('.faq-a');
+      btn.addEventListener('click', function(){
+        var open = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(function(o){
+          if(o !== item){ o.classList.remove('open'); o.querySelector('.faq-a').style.maxHeight = null; }
+        });
+        item.classList.toggle('open', !open);
+        ans.style.maxHeight = !open ? ans.scrollHeight + 'px' : null;
+      });
+    });
+
+    try{
+      var els = document.querySelectorAll('.reveal');
+      if('IntersectionObserver' in window){
+        var io = new IntersectionObserver(function(entries){
+          entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+        }, {threshold:0.12});
+        els.forEach(function(el){ io.observe(el); });
+      } else {
+        els.forEach(function(el){ el.classList.add('in'); });
+      }
+    }catch(e){}
+  })();
+</script>
