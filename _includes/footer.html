@@ -18,7 +18,7 @@
       <h2>{{ t.footer_contact }}</h2>
       <a href="mailto:{{ site.contact.email }}" dir="ltr">{{ site.contact.email }}</a>
       <a href="tel:{{ site.contact.phone_link }}" dir="ltr">{{ site.contact.phone }}</a>
-      <a href="{{ site.contact.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+      {% include social-links.html %}
     </div>
   </div>
   <div class="wrap footer-bottom">
