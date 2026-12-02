@@ -270,6 +270,13 @@ section[id] { scroll-margin-top: 72px; }
 .contact-card .btn-ghost { color: #F4F1EA; border-color: rgba(244, 241, 234, .4); }
 .contact-card .btn-ghost:hover { color: #FFFFFF; border-color: #FFFFFF; }
 .contact-email { color: rgba(244, 241, 234, .8); text-align: center; font-size: .9rem; word-break: break-all; }
+.social { display: flex; flex-wrap: wrap; gap: 10px; }
+.social a { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); color: var(--muted); text-decoration: none; transition: color .2s, border-color .2s, transform .2s; }
+.social a:hover { color: var(--sage); border-color: var(--sage); transform: translateY(-2px); }
+.social svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.social-center { justify-content: center; }
+.contact-card .social a { color: #F4F1EA; border-color: rgba(244, 241, 234, .4); }
+.contact-card .social a:hover { color: #FFFFFF; border-color: #FFFFFF; }
 
 /* ---------- page + post ---------- */
 .page-hero { padding: 64px 0 28px; }
@@ -316,6 +323,8 @@ section[id] { scroll-margin-top: 72px; }
 .author-box img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: 50% 15%; flex: none; }
 .author-box p { color: var(--muted); margin: 6px 0 8px; font-size: .97rem; }
 .author-box a { font-weight: 700; text-decoration: none; }
+.author-links { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.author-links .social a { width: 36px; height: 36px; }
 .disclaimer { color: var(--muted); font-size: .88rem; margin-top: 18px; }
 .more-posts { padding-top: 32px; }
 .more-posts .section-head { margin-bottom: 26px; }
@@ -329,6 +338,8 @@ section[id] { scroll-margin-top: 72px; }
 :lang(ar) .footer-col h2 { letter-spacing: 0; font-size: .92rem; }
 .footer-col a { display: block; width: fit-content; color: var(--muted); text-decoration: none; margin-bottom: 9px; font-size: .97rem; }
 .footer-col a:hover { color: var(--sage); }
+.footer-col .social { margin-top: 4px; }
+.footer-col .social a { display: inline-grid; width: 38px; height: 38px; margin: 0; }
 .footer-bottom { border-top: 1px solid var(--border); padding-top: 20px; padding-bottom: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; color: var(--muted); font-size: .86rem; }
 .footer-bottom .disclaimer { margin: 0; max-width: 70ch; font-size: .86rem; }
 
