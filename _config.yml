@@ -1,0 +1,71 @@
+title: Hussein Mostafa
+description: "Learning the science of behavior — notes from my path to RBT and BCBA, in English and Arabic."
+url: "https://husseinhusseinmostafa.work"
+baseurl: ""
+lang: en
+locale: en_US
+timezone: America/New_York
+
+author:
+  name: Hussein Mostafa
+  url: "https://husseinhusseinmostafa.work"
+
+contact:
+  email: husseinmostafa@husseinhusseinmostafa.work
+  phone: "+1 (678) 356-2346"
+  phone_link: "+16783562346"
+  linkedin: "https://www.linkedin.com/in/ihusseinmostafa/"
+
+social:
+  name: Hussein Mostafa
+  links:
+    - "https://www.linkedin.com/in/ihusseinmostafa/"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - HOW-TO-POST.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+
+# English is the default; anything under /ar/ is Arabic.
+# English posts live in _posts/, Arabic posts in ar/_posts/.
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: en
+      locale: en_US
+  - scope:
+      path: "ar"
+    values:
+      lang: ar
+      locale: ar_AR
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      lang: en
+      locale: en_US
+      permalink: /blog/:title/
+  - scope:
+      path: "ar"
+      type: posts
+    values:
+      layout: post
+      lang: ar
+      locale: ar_AR
+      permalink: /ar/blog/:title/
