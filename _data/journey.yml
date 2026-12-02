@@ -1,0 +1,37 @@
+# The timeline on the home page. status: past | now | next | goal
+# To move forward: change "now" to "past" and the next step from "next" to "now".
+- status: past
+  en:
+    title: Coaching PE & gymnastics
+    text: "Years of coaching taught me how people learn new skills: small steps, clear feedback, and lots of encouragement."
+  ar:
+    title: تدريب التربية البدنية والجمباز
+    text: "علّمتني سنوات التدريب كيف يتعلّم الناس المهارات الجديدة: خطوات صغيرة، وتغذية راجعة واضحة، وتشجيع مستمر."
+- status: past
+  en:
+    title: Medical interpreting
+    text: "Trained as an Arabic–English medical interpreter, completed HIPAA & privacy-law coursework (UPenn via Coursera), and volunteered with Tarjimly and Care to Translate."
+  ar:
+    title: الترجمة الطبية
+    text: "تدرّبت على الترجمة الطبية بين العربية والإنجليزية، وأنهيت دراسة HIPAA وقانون الخصوصية (جامعة بنسلفانيا عبر Coursera)، وتطوّعت في الترجمة مع Tarjimly وCare to Translate."
+- status: now
+  en:
+    title: 40-hour RBT training
+    text: "Working through the 40-hour training course required for the Registered Behavior Technician credential."
+  ar:
+    title: تدريب الـ 40 ساعة لـ RBT
+    text: "أدرس حالياً التدريب المطلوب (40 ساعة) للحصول على شهادة فني السلوك المسجَّل."
+- status: next
+  en:
+    title: First role & the RBT exam
+    text: "Starting work as a behavior technician under supervision, then sitting for the RBT certification exam."
+  ar:
+    title: أول وظيفة وامتحان RBT
+    text: "بدء العمل كفني سلوك تحت الإشراف، ثم التقدّم لامتحان شهادة RBT."
+- status: goal
+  en:
+    title: "Master's in ABA → BCBA"
+    text: "Researching graduate programs now. The long-term goal: Board Certified Behavior Analyst."
+  ar:
+    title: ماجستير ABA ثم BCBA
+    text: "أبحث الآن عن برامج الماجستير، والهدف على المدى البعيد: محلل سلوك معتمد (BCBA)."

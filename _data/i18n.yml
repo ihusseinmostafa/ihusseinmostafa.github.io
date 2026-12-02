@@ -1,0 +1,174 @@
+en:
+  name: Hussein Mostafa
+  name_other: حسين مصطفى
+  home_url: /
+  blog_url: /blog/
+  about_url: /about/
+  other_home: /ar/
+  other_lang: ar
+  other_lang_name: العربية
+  skip: Skip to content
+  menu: Menu
+  nav_home: Home
+  nav_about: About
+  nav_blog: Blog
+  nav_contact: Contact
+
+  hero_eyebrow: "Applied Behavior Analysis · Atlanta, GA"
+  hero_title: "Learning the science of behavior, one step at a time."
+  hero_lede: "I'm Hussein Mostafa, a bilingual (Arabic–English) career-changer training to become a Registered Behavior Technician, with my sights set on becoming a Board Certified Behavior Analyst. This is where I document the journey and share what I learn."
+  status_label: Right now
+  status_text: Completing my 40-hour RBT training
+  cta_blog: Read the blog
+  cta_about: My story
+
+  journey_eyebrow: The path
+  journey_title: From the gym floor to behavior analysis
+  journey_sub: "Every step so far has been about helping people learn — and making sure they're understood."
+  status:
+    past: Background
+    now: In progress
+    next: Up next
+    goal: The goal
+
+  bring_eyebrow: What I bring
+  bring_title: Skills I'm carrying into ABA
+  bring:
+    - title: Two languages, one bridge
+      text: "Native Arabic and fluent English. I want Arabic-speaking families to have someone who can explain their child's program in the language they think in."
+    - title: Years of coaching
+      text: "Teaching physical education and gymnastics taught me to break skills into small steps, celebrate progress, and stay patient when learning takes time."
+    - title: Privacy-minded from day one
+      text: "My medical interpreting training included HIPAA and privacy-law coursework, so protecting client confidentiality is already second nature."
+
+  blog_eyebrow: From the blog
+  blog_title: Notes from the journey
+  blog_sub: "Study notes, ABA terms in English and Arabic, and honest reflections as I learn."
+  all_posts: "All posts →"
+  topics:
+    - Study notes
+    - ABA in Arabic
+    - RBT → BCBA
+    - Working with families
+    - Reflections
+  no_posts: The first posts are on their way.
+
+  blog_page_eyebrow: Blog
+  blog_page_title: Notes from my ABA journey
+  blog_page_lede: "What I'm studying, the terms I'm learning in both languages, and what it's really like to start a career in behavior analysis."
+
+  contact_eyebrow: "Let's connect"
+  contact_title: Open to behavior technician opportunities in metro Atlanta
+  contact_text: "Hiring for an RBT or behavior technician role, a BCBA open to mentoring a newcomer, or an Arabic-speaking family looking for resources? I'd love to hear from you."
+  email_btn: Email me
+  linkedin_btn: Connect on LinkedIn
+
+  footer_tagline: "Documenting my path in Applied Behavior Analysis — in English and Arabic."
+  footer_explore: Explore
+  footer_contact: Contact
+  disclaimer: "I'm a student in training, not a certified practitioner. Content on this site is educational and is not clinical advice."
+  rights: All rights reserved.
+
+  read_prefix: ""
+  read_suffix: " min read"
+  back_to_blog: "← All posts"
+  read_translation: "اقرأ هذه التدوينة بالعربية"
+  more_posts: More from the blog
+  author_bio: "Training to become an RBT in Atlanta, GA, on the path to BCBA. Writing about ABA in English and Arabic."
+  not_found_title: Page not found
+  not_found_text: "That page doesn't exist — it may have moved."
+  not_found_btn: Back to home
+
+ar:
+  name: حسين مصطفى
+  name_other: Hussein Mostafa
+  home_url: /ar/
+  blog_url: /ar/blog/
+  about_url: /ar/about/
+  other_home: /
+  other_lang: en
+  other_lang_name: English
+  skip: انتقل إلى المحتوى
+  menu: القائمة
+  nav_home: الرئيسية
+  nav_about: عنّي
+  nav_blog: المدونة
+  nav_contact: تواصل
+
+  hero_eyebrow: "تحليل السلوك التطبيقي · أتلانتا، جورجيا"
+  hero_title: "أتعلّم علم السلوك، خطوة بخطوة."
+  hero_lede: "أنا حسين مصطفى، أتحدث العربية والإنجليزية، وأبني مساراً مهنياً جديداً في تحليل السلوك التطبيقي (ABA). أتدرّب حالياً لأصبح فني سلوك مسجَّلاً (RBT)، وهدفي أن أصبح محلل سلوك معتمداً (BCBA). هنا أوثّق رحلتي وأشارك ما أتعلّمه."
+  status_label: الآن
+  status_text: أُكمل تدريب الـ 40 ساعة لشهادة RBT
+  cta_blog: اقرأ المدونة
+  cta_about: قصتي
+
+  journey_eyebrow: المسار
+  journey_title: من صالة التدريب إلى تحليل السلوك
+  journey_sub: "كل خطوة حتى الآن كانت عن مساعدة الناس على التعلّم، والتأكد من أن كلامهم مفهوم."
+  status:
+    past: خلفيتي
+    now: جارٍ الآن
+    next: الخطوة القادمة
+    goal: الهدف
+
+  bring_eyebrow: ما أقدّمه
+  bring_title: مهارات أحملها معي إلى ABA
+  bring:
+    - title: لغتان وجسر واحد
+      text: "العربية لغتي الأم، والإنجليزية بطلاقة. أريد أن تجد كل أسرة تتحدث العربية من يشرح لها برنامج طفلها باللغة التي تفكّر بها."
+    - title: سنوات من التدريب الرياضي
+      text: "علّمني تدريس التربية البدنية والجمباز تقسيم المهارة إلى خطوات صغيرة، والاحتفاء بكل تقدّم، والصبر حين يأخذ التعلّم وقته."
+    - title: الخصوصية أولاً
+      text: "تضمّن تدريبي في الترجمة الطبية دراسة قانون HIPAA وخصوصية المرضى، لذلك فحماية سرية العملاء جزء أصيل من طريقة عملي."
+
+  blog_eyebrow: من المدونة
+  blog_title: ملاحظات من الرحلة
+  blog_sub: "ملاحظات دراسية، ومصطلحات ABA بالعربية والإنجليزية، وتأملات صادقة وأنا أتعلّم."
+  all_posts: "كل التدوينات ←"
+  topics:
+    - ملاحظات دراسية
+    - ABA بالعربي
+    - من RBT إلى BCBA
+    - العمل مع الأسر
+    - تأملات
+  no_posts: أولى التدوينات في الطريق.
+
+  blog_page_eyebrow: المدونة
+  blog_page_title: ملاحظات من رحلتي في تحليل السلوك
+  blog_page_lede: "ما أدرسه، والمصطلحات التي أتعلّمها باللغتين، وكيف تبدو فعلاً بداية مسار مهني في تحليل السلوك."
+
+  contact_eyebrow: لنتواصل
+  contact_title: متاح لفرص العمل كفني سلوك في منطقة أتلانتا
+  contact_text: "إن كنت تبحث عن فني سلوك (RBT)، أو كنت محلل سلوك معتمداً ترغب في إرشاد شخص جديد في المجال، أو أسرة تتحدث العربية وتبحث عن مصادر، يسعدني تواصلك."
+  email_btn: راسلني
+  linkedin_btn: تواصل عبر LinkedIn
+
+  footer_tagline: "أوثّق مساري في تحليل السلوك التطبيقي، بالعربية والإنجليزية."
+  footer_explore: تصفّح
+  footer_contact: تواصل
+  disclaimer: "أنا طالب في مرحلة التدريب ولست ممارساً معتمداً. المحتوى هنا تعليمي وليس استشارة علاجية."
+  rights: جميع الحقوق محفوظة.
+
+  read_prefix: "مدة القراءة: "
+  read_suffix: " د"
+  back_to_blog: "→ كل التدوينات"
+  read_translation: "Read this post in English"
+  more_posts: المزيد من المدونة
+  author_bio: "أتدرّب لأصبح فني سلوك مسجَّلاً (RBT) في أتلانتا، في طريقي إلى BCBA. أكتب عن ABA بالعربية والإنجليزية."
+  not_found_title: الصفحة غير موجودة
+  not_found_text: "هذه الصفحة غير موجودة، ربما نُقلت إلى مكان آخر."
+  not_found_btn: العودة للرئيسية
+  months:
+    - يناير
+    - فبراير
+    - مارس
+    - أبريل
+    - مايو
+    - يونيو
+    - يوليو
+    - أغسطس
+    - سبتمبر
+    - أكتوبر
+    - نوفمبر
+    - ديسمبر
