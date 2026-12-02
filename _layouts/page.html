@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+<section class="page-hero">
+  <div class="wrap narrow page-hero-inner{% if page.photo %} with-photo{% endif %}">
+    <div>
+      {%- if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+      <h1>{{ page.title }}</h1>
+      {%- if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+    </div>
+    {%- if page.photo %}
+    <img class="page-photo" src="{{ '/assets/img/hussein.jpg' | relative_url }}" alt="{{ t.name }}" width="391" height="522">
+    {%- endif %}
+  </div>
+</section>
+<div class="wrap narrow prose">
+{{ content }}
+</div>
+{% include contact-band.html %}

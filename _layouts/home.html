@@ -1,0 +1,106 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign lang = page.lang -%}
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+  </div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">{{ t.hero_eyebrow }}</p>
+      <p class="hero-name">
+        <span>{{ t.name }}</span>
+        <span class="hero-name-alt" lang="{{ t.other_lang }}">{{ t.name_other }}</span>
+      </p>
+      <h1>{{ t.hero_title }}</h1>
+      <p class="lede">{{ t.hero_lede }}</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="{{ t.blog_url | relative_url }}">{{ t.cta_blog }}</a>
+        <a class="btn btn-ghost" href="{{ t.about_url | relative_url }}">{{ t.cta_about }}</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="portrait-frame">
+        <img src="{{ '/assets/img/hussein.jpg' | relative_url }}" alt="{{ t.name }}" width="391" height="522">
+      </div>
+      <div class="status-chip">
+        <span class="pulse" aria-hidden="true"></span>
+        <span><strong>{{ t.status_label }}</strong>{{ t.status_text }}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="journey" id="journey">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">{{ t.journey_eyebrow }}</p>
+      <h2>{{ t.journey_title }}</h2>
+      <p class="sub">{{ t.journey_sub }}</p>
+    </div>
+    <ol class="timeline">
+      {%- for step in site.data.journey %}
+      {%- assign s = step[lang] %}
+      <li class="step step-{{ step.status }} reveal">
+        <span class="step-dot" aria-hidden="true"></span>
+        <span class="step-status">{{ t.status[step.status] }}</span>
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.text }}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="bring">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">{{ t.bring_eyebrow }}</p>
+      <h2>{{ t.bring_title }}</h2>
+    </div>
+    <div class="bring-grid">
+      {%- for item in t.bring %}
+      <div class="bring-card reveal">
+        <div class="bring-icon" aria-hidden="true">
+          {%- case forloop.index -%}
+          {%- when 1 -%}<svg viewBox="0 0 24 24"><path d="M4 5h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/><path d="M19 9h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v3l-4-3h-3"/></svg>
+          {%- when 2 -%}<svg viewBox="0 0 24 24"><path d="M3 20h5v-5h5v-5h5V5h3"/><path d="M3 20h18"/></svg>
+          {%- else -%}<svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          {%- endcase -%}
+        </div>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="latest">
+  <div class="wrap">
+    <div class="section-head split reveal">
+      <div>
+        <p class="eyebrow">{{ t.blog_eyebrow }}</p>
+        <h2>{{ t.blog_title }}</h2>
+        <p class="sub">{{ t.blog_sub }}</p>
+      </div>
+      <a class="link-arrow" href="{{ t.blog_url | relative_url }}">{{ t.all_posts }}</a>
+    </div>
+    <ul class="topics reveal">
+      {%- for topic in t.topics %}<li>{{ topic }}</li>{% endfor %}
+    </ul>
+    {%- assign posts = site.posts | where: "lang", lang %}
+    {%- if posts.size > 0 %}
+    <div class="post-grid">
+      {%- for post in posts limit: 3 %}{% include post-card.html post=post %}{% endfor %}
+    </div>
+    {%- else %}
+    <p class="empty">{{ t.no_posts }}</p>
+    {%- endif %}
+  </div>
+</section>
+
+{% include contact-band.html %}
