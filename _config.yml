@@ -12,14 +12,18 @@ author:
 
 contact:
   email: husseinmostafa@husseinhusseinmostafa.work
-  phone: "+1 (678) 356-2346"
-  phone_link: "+16783562346"
+  phone: "+1 (678) 699-2717"
+  phone_link: "+16786992717"
   linkedin: "https://www.linkedin.com/in/ihusseinmostafa/"
+  instagram: "https://www.instagram.com/ihusseinmostafa/"
+  facebook: "https://www.facebook.com/ihusseinmostafa/"
 
 social:
   name: Hussein Mostafa
   links:
     - "https://www.linkedin.com/in/ihusseinmostafa/"
+    - "https://www.instagram.com/ihusseinmostafa/"
+    - "https://www.facebook.com/ihusseinmostafa/"
 
 markdown: kramdown
 kramdown:
