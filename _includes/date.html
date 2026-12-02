@@ -1,0 +1,7 @@
+{%- assign d = include.date -%}
+{%- if page.lang == "ar" -%}
+{%- assign m = d | date: "%-m" | minus: 1 -%}
+{{- d | date: "%-d" }} {{ site.data.i18n.ar.months[m] }} {{ d | date: "%Y" -}}
+{%- else -%}
+{{- d | date: "%B %-d, %Y" -}}
+{%- endif -%}

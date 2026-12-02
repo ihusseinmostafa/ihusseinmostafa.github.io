@@ -1,0 +1,16 @@
+{%- comment -%}
+  Sets: t (UI strings for this page's language), alt_url (same page in the other language),
+  has_translation (true when a real translated page exists).
+{%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- assign alt_url = page.alt -%}
+{%- assign has_translation = false -%}
+{%- if page.alt -%}{%- assign has_translation = true -%}{%- endif -%}
+{%- if page.ref -%}
+  {%- assign alt_doc = site.posts | where: "ref", page.ref | where_exp: "p", "p.lang != page.lang" | first -%}
+  {%- if alt_doc -%}
+    {%- assign alt_url = alt_doc.url -%}
+    {%- assign has_translation = true -%}
+  {%- endif -%}
+{%- endif -%}
+{%- unless alt_url -%}{%- assign alt_url = t.other_home -%}{%- endunless -%}

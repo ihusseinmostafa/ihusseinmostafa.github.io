@@ -1,0 +1,22 @@
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <div class="contact-copy">
+        <p class="eyebrow">{{ t.contact_eyebrow }}</p>
+        <h2>{{ t.contact_title }}</h2>
+        <p>{{ t.contact_text }}</p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="mailto:{{ site.contact.email }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          {{ t.email_btn }}
+        </a>
+        <a class="btn btn-ghost" href="{{ site.contact.linkedin }}" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+          {{ t.linkedin_btn }}
+        </a>
+        <a class="contact-email" href="mailto:{{ site.contact.email }}" dir="ltr">{{ site.contact.email }}</a>
+      </div>
+    </div>
+  </div>
+</section>
