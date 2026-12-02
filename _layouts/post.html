@@ -43,9 +43,10 @@ layout: default
       <div>
         <strong>{{ t.name }}</strong>
         <p>{{ t.author_bio }}</p>
-        <a href="{{ site.contact.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
-        <span aria-hidden="true">·</span>
-        <a href="mailto:{{ site.contact.email }}">{{ t.email_btn }}</a>
+        <div class="author-links">
+          {% include social-links.html %}
+          <a href="mailto:{{ site.contact.email }}">{{ t.email_btn }}</a>
+        </div>
       </div>
     </div>
     <p class="disclaimer">{{ t.disclaimer }}</p>
