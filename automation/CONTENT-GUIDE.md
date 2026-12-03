@@ -74,6 +74,12 @@ English file: `_posts/YYYY-MM-DD-slug.md`. Arabic file: `ar/_posts/YYYY-MM-DD-sl
 
 For each article, add any new key terms (usually 2–5) to `_data/glossary.yml` with English, Arabic, and one-sentence definitions in both languages, plus `post: <ref>`. Never duplicate an existing `id`.
 
+## Books & guides page (`_data/books.yml`)
+
+- Add only resources that are **free and legal from the official source**: the publisher, the author, a foundation, a government agency, the BACB, or PubMed Central. Never link to pirated copies or third-party PDF sites, and never upload copies of copyrighted books to the site.
+- Open the link before adding it and confirm it is the real, current, free version. Record the license (e.g. "CC BY-NC-SA 4.0", "Free from the BACB").
+- Write a 1–2 sentence summary in both English and Arabic saying what it is and who it helps. Set `type` (book, guide, paper), `topic`, `level`, and `lang` (the resource's own language). Write `title` in the resource's own language; for an Arabic resource add an English `subtitle`.
+
 ## LinkedIn post (one per article)
 
 Posted from the page **Hussein Mostafa | ABA Notes**, **entirely in English**, with the English article card image attached. Link only to the English article; no Arabic text and no Arabic link in the post (the Arabic version is reached from the site's language switch).
