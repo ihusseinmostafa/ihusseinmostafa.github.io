@@ -36,7 +36,10 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
+future: false
+
 exclude:
+  - automation
   - README.md
   - HOW-TO-POST.md
   - Gemfile
