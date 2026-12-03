@@ -391,7 +391,6 @@ section[id] { scroll-margin-top: 72px; }
 .sources ol { font-size: .95rem; color: var(--muted); }
 .sources li { overflow-wrap: anywhere; text-align: start; }
 .sources li a { color: var(--sage); }
-.ai-note { margin-top: 1.6em; font-size: .88rem; color: var(--muted); font-style: italic; }
 
 @media (max-width: 960px) {
   .hero-grid { grid-template-columns: 1fr; gap: 48px; }
