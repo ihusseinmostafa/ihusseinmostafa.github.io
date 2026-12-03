@@ -1,0 +1,69 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+<section class="page-hero">
+  <div class="wrap narrow">
+    <p class="eyebrow">{{ t.books_eyebrow }}</p>
+    <h1>{{ t.books_title }}</h1>
+    <p class="lede">{{ t.books_lede }}</p>
+    <div class="book-filters" role="group" aria-label="{{ t.books_filter_label }}">
+      <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">{{ t.books_filter_all }}</button>
+      <button type="button" class="chip" data-filter="book" aria-pressed="false">{{ t.books_types.book }}</button>
+      <button type="button" class="chip" data-filter="guide" aria-pressed="false">{{ t.books_types.guide }}</button>
+      <button type="button" class="chip" data-filter="paper" aria-pressed="false">{{ t.books_types.paper }}</button>
+      <button type="button" class="chip" data-filter="ar" aria-pressed="false">{{ t.books_filter_arabic }}</button>
+    </div>
+  </div>
+</section>
+<section class="books-section">
+  <div class="wrap">
+    <div class="book-grid" data-books>
+      {%- for b in site.data.books %}
+      {%- assign tp = site.data.library | where: "slug", b.topic | first %}
+      <article class="book-card" id="{{ b.id }}" data-type="{{ b.type }}" data-lang="{{ b.lang }}">
+        <div class="book-top">
+          <span class="book-type book-type-{{ b.type }}">{{ t.books_types[b.type] }}</span>
+          {%- if tp %}<a class="book-topic" href="{{ t.library_url | append: '#' | append: tp.slug | relative_url }}">{{ tp[page.lang].name }}</a>{% endif %}
+        </div>
+        <h2 lang="{{ b.lang }}" dir="{% if b.lang == 'ar' %}rtl{% else %}ltr{% endif %}">{{ b.title }}</h2>
+        {%- if b.subtitle %}<p class="book-sub" lang="en" dir="ltr">{{ b.subtitle }}</p>{% endif %}
+        <p class="book-by" lang="en" dir="ltr">{{ b.author }} · {{ b.year }}</p>
+        <p class="book-sum">{% if page.lang == "ar" %}{{ b.summary_ar }}{% else %}{{ b.summary_en }}{% endif %}</p>
+        <ul class="book-meta">
+          <li>{{ t.books_levels[b.level] }}</li>
+          <li>{{ t.books_langs[b.lang] }}</li>
+          <li lang="en" dir="ltr">{{ b.format }}</li>
+        </ul>
+        <a class="book-link" href="{{ b.url }}" target="_blank" rel="noopener">{{ t.books_read }} {{ b.publisher }} <span aria-hidden="true">↗</span></a>
+        <p class="book-license" lang="en" dir="ltr">{{ b.license }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+    <p class="empty" data-books-none hidden>{{ t.books_none }}</p>
+    <div class="books-note">
+      <p>{{ t.books_note }}</p>
+      <p><a href="mailto:{{ site.contact.email }}?subject=ABA%20Notes%20%E2%80%93%20resource%20suggestion">{{ t.books_suggest }}</a></p>
+    </div>
+  </div>
+</section>
+<script>
+(function () {
+  var chips = document.querySelectorAll('.book-filters .chip');
+  var cards = document.querySelectorAll('[data-books] .book-card');
+  var none = document.querySelector('[data-books-none]');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function (c) { var on = c === chip; c.classList.toggle('is-on', on); c.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      var shown = 0;
+      cards.forEach(function (card) {
+        var hit = f === 'all' || card.getAttribute('data-type') === f || (f === 'ar' && card.getAttribute('data-lang') === 'ar');
+        card.hidden = !hit;
+        if (hit) shown++;
+      });
+      none.hidden = shown !== 0;
+    });
+  });
+})();
+</script>

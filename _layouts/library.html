@@ -10,6 +10,7 @@ layout: default
     <ul class="topics">
       {%- for tp in site.data.library %}<li><a href="#{{ tp.slug }}">{{ tp[page.lang].name }}</a></li>{% endfor %}
       <li><a href="{{ t.glossary_url | relative_url }}">{{ t.glossary_cta_title }}</a></li>
+      <li><a href="{{ t.books_url | relative_url }}">{{ t.books_cta_title }}</a></li>
     </ul>
   </div>
 </section>
@@ -37,9 +38,15 @@ layout: default
       {%- endif %}
     </section>
     {%- endfor %}
-    <a class="glossary-cta" href="{{ t.glossary_url | relative_url }}">
-      <strong>{{ t.glossary_cta_title }}</strong>
-      <span>{{ t.glossary_cta_text }}</span>
-    </a>
+    <div class="lib-ctas">
+      <a class="glossary-cta" href="{{ t.glossary_url | relative_url }}">
+        <strong>{{ t.glossary_cta_title }}</strong>
+        <span>{{ t.glossary_cta_text }}</span>
+      </a>
+      <a class="glossary-cta" href="{{ t.books_url | relative_url }}">
+        <strong>{{ t.books_cta_title }}</strong>
+        <span>{{ t.books_cta_text }}</span>
+      </a>
+    </div>
   </div>
 </section>
