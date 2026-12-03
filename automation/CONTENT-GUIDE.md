@@ -76,15 +76,14 @@ For each article, add any new key terms (usually 2–5) to `_data/glossary.yml` 
 
 ## LinkedIn post (one per article)
 
-Posted from the page **Hussein Mostafa | ABA Notes**, in English, with the article card image attached:
+Posted from the page **Hussein Mostafa | ABA Notes**, **entirely in English**, with the English article card image attached. Link only to the English article; no Arabic text and no Arabic link in the post (the Arabic version is reached from the site's language switch).
 
 ```
 {One-line hook: a question or a surprising, sourced fact}
 
 {3 short lines, one per key takeaway}
 
-Read the full article (English): {EN URL}
-النسخة العربية: {AR URL}
+Read the full article: {EN URL}
 
 #ABA #AppliedBehaviorAnalysis #BehaviorAnalysis #{1–2 topic tags such as #RBT #BCBA #Autism}
 ```
