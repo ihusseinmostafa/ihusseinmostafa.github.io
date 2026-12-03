@@ -1,0 +1,36 @@
+# Library topics. Every post sets `topic:` to one of these slugs.
+- slug: basics
+  en:
+    name: ABA Basics
+    desc: "Plain-language explanations of the core ideas in Applied Behavior Analysis."
+  ar:
+    name: أساسيات ABA
+    desc: "شرح مبسّط للأفكار الأساسية في تحليل السلوك التطبيقي."
+- slug: rbt
+  en:
+    name: RBT Study Notes
+    desc: "What a Registered Behavior Technician needs to know: measurement, skill acquisition, behavior reduction, documentation and ethics."
+  ar:
+    name: مذكرات RBT
+    desc: "ما يحتاج فني السلوك المسجَّل إلى معرفته: القياس، واكتساب المهارات، وتقليل السلوك، والتوثيق، والأخلاقيات."
+- slug: families
+  en:
+    name: For Families
+    desc: "General information for families learning about ABA services in the U.S. Educational only, not clinical advice."
+  ar:
+    name: للأسر
+    desc: "معلومات عامة للأسر التي تتعرّف على خدمات ABA في الولايات المتحدة. محتوى تعليمي وليس نصيحة علاجية."
+- slug: career
+  en:
+    name: Careers in ABA
+    desc: "The path from RBT to BCaBA and BCBA: requirements, exams, and what the work looks like."
+  ar:
+    name: المسار المهني
+    desc: "الطريق من RBT إلى BCaBA وBCBA: المتطلبات، والاختبارات، وطبيعة العمل."
+- slug: journey
+  en:
+    name: My Journey
+    desc: "Personal updates from my own path into the field."
+  ar:
+    name: رحلتي
+    desc: "تحديثات شخصية من رحلتي في المجال."

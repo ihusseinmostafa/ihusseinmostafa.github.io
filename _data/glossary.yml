@@ -1,0 +1,92 @@
+# ABA glossary (English / Arabic). Plain-language definitions.
+# `post:` (optional) is the `ref` of an article that explains the term in depth.
+- id: applied-behavior-analysis
+  en: Applied Behavior Analysis (ABA)
+  ar: تحليل السلوك التطبيقي
+  def_en: "The science of learning and behavior applied to improve behaviors that matter in people's daily lives, using measurement and data to guide decisions."
+  def_ar: "علم التعلّم والسلوك حين يُطبَّق لتحسين سلوكيات مهمة في حياة الناس اليومية، مع الاعتماد على القياس والبيانات في اتخاذ القرارات."
+- id: behavior
+  en: Behavior
+  ar: السلوك
+  def_en: "Anything a person does that can be observed and measured, such as speaking, walking, or raising a hand."
+  def_ar: "أي شيء يفعله الإنسان ويمكن ملاحظته وقياسه، مثل الكلام أو المشي أو رفع اليد."
+- id: antecedent
+  en: Antecedent
+  ar: المثير السابق
+  def_en: "What happens in the environment immediately before a behavior."
+  def_ar: "ما يحدث في البيئة مباشرةً قبل السلوك."
+- id: consequence
+  en: Consequence
+  ar: النتيجة (العاقبة)
+  def_en: "What happens immediately after a behavior. Consequences affect how likely the behavior is to happen again."
+  def_ar: "ما يحدث مباشرةً بعد السلوك. والنتائج تؤثّر في احتمال تكرار السلوك مستقبلاً."
+- id: reinforcement
+  en: Reinforcement
+  ar: التعزيز
+  def_en: "A consequence that makes a behavior more likely to happen again in the future."
+  def_ar: "نتيجة تجعل السلوك أكثر احتمالاً للتكرار في المستقبل."
+- id: positive-reinforcement
+  en: Positive reinforcement
+  ar: التعزيز الإيجابي
+  def_en: "Adding something after a behavior (for example praise or a preferred item) that makes the behavior more likely to happen again."
+  def_ar: "إضافة شيء بعد السلوك (مثل المديح أو شيء محبّب) يجعل السلوك أكثر احتمالاً للتكرار."
+- id: negative-reinforcement
+  en: Negative reinforcement
+  ar: التعزيز السلبي
+  def_en: "Removing something after a behavior (for example a loud noise) that makes the behavior more likely to happen again. It is not the same as punishment."
+  def_ar: "إزالة شيء بعد السلوك (مثل صوت مزعج) تجعل السلوك أكثر احتمالاً للتكرار. وهو ليس عقاباً."
+- id: punishment
+  en: Punishment
+  ar: العقاب
+  def_en: "In behavior analysis, any consequence that makes a behavior less likely to happen again. The term is technical and does not mean harm."
+  def_ar: "في تحليل السلوك، أي نتيجة تجعل السلوك أقل احتمالاً للتكرار. والمصطلح علمي ولا يعني الإيذاء."
+- id: extinction
+  en: Extinction
+  ar: الإطفاء
+  def_en: "No longer reinforcing a behavior that used to be reinforced, so that the behavior gradually decreases."
+  def_ar: "التوقّف عن تعزيز سلوك كان يُعزَّز من قبل، فيقلّ السلوك تدريجياً."
+- id: prompt
+  en: Prompt
+  ar: التلقين
+  def_en: "Extra help given so a learner can respond correctly, such as a gesture, a model, or physical guidance. Prompts are faded over time."
+  def_ar: "مساعدة إضافية تُقدَّم ليستجيب المتعلّم بشكل صحيح، مثل الإشارة أو النمذجة أو التوجيه الجسدي، ثم تُسحب تدريجياً."
+- id: baseline
+  en: Baseline
+  ar: خط الأساس
+  def_en: "Measurement of a behavior before any intervention begins, used as the point of comparison."
+  def_ar: "قياس السلوك قبل بدء أي تدخّل، ويُستخدم نقطةً للمقارنة."
+- id: functional-behavior-assessment
+  en: Functional Behavior Assessment (FBA)
+  ar: تقييم السلوك الوظيفي
+  def_en: "A process for identifying the function (purpose) a behavior serves for a person, so that support plans can address it."
+  def_ar: "عملية لتحديد الوظيفة (الغرض) التي يؤدّيها السلوك للشخص، حتى تتعامل معها خطط الدعم."
+- id: generalization
+  en: Generalization
+  ar: التعميم
+  def_en: "When a learned skill also appears with different people, places, or materials than the ones used in teaching."
+  def_ar: "ظهور المهارة المتعلَّمة مع أشخاص أو أماكن أو أدوات مختلفة عن تلك التي استُخدمت في التعليم."
+- id: task-analysis
+  en: Task analysis
+  ar: تحليل المهمة
+  def_en: "Breaking a complex skill into smaller, teachable steps."
+  def_ar: "تقسيم المهارة المركّبة إلى خطوات أصغر يمكن تعليمها."
+- id: discrete-trial-training
+  en: Discrete Trial Training (DTT)
+  ar: التدريب بالمحاولات المنفصلة
+  def_en: "A structured teaching method that breaks skills into short trials, each with a clear instruction, a response, and a consequence."
+  def_ar: "طريقة تعليم منظّمة تقسّم المهارة إلى محاولات قصيرة، لكلٍّ منها تعليمة واضحة واستجابة ونتيجة."
+- id: natural-environment-teaching
+  en: Natural Environment Teaching (NET)
+  ar: التعليم في البيئة الطبيعية
+  def_en: "Teaching skills during everyday activities and play, using the learner's own interests."
+  def_ar: "تعليم المهارات أثناء الأنشطة اليومية واللعب، اعتماداً على اهتمامات المتعلّم نفسه."
+- id: registered-behavior-technician
+  en: Registered Behavior Technician (RBT)
+  ar: فني السلوك المسجَّل
+  def_en: "A paraprofessional credential from the BACB. RBTs deliver behavior-analytic services under the close, ongoing supervision of a qualified supervisor."
+  def_ar: "شهادة مهنية مساعدة يمنحها مجلس BACB. يقدّم حاملها خدمات تحليل السلوك تحت إشراف مستمر ودقيق من مشرف مؤهَّل."
+- id: bcba
+  en: Board Certified Behavior Analyst (BCBA)
+  ar: محلّل السلوك المعتمد من البورد
+  def_en: "A graduate-level certification in behavior analysis from the BACB."
+  def_ar: "شهادة في تحليل السلوك على مستوى الدراسات العليا يمنحها مجلس BACB."

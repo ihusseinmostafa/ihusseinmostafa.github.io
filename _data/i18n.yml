@@ -13,6 +13,30 @@ en:
   nav_about: About
   nav_blog: Blog
   nav_contact: Contact
+  library_url: /library/
+  glossary_url: /glossary/
+  nav_library: Library
+  library_eyebrow: Library
+  library_title: The ABA Notes library
+  library_lede: "Short, sourced articles on Applied Behavior Analysis, organized by topic. Every article lists its sources at the end."
+  library_empty: Articles in this topic are coming soon.
+  library_count_one: article
+  library_count_many: articles
+  browse_library: "Browse the library →"
+  glossary_eyebrow: Glossary
+  glossary_title: ABA terms in English and Arabic
+  glossary_lede: "Plain-language definitions of common ABA terms, with the Arabic equivalent for each."
+  glossary_search: "Search terms…"
+  glossary_none: No matching terms.
+  glossary_read: "Read the article →"
+  glossary_cta_title: ABA glossary
+  glossary_cta_text: "Common ABA terms with their Arabic equivalents."
+  glossary_note: "Definitions are written in plain language based on standard ABA references, including Cooper, Heron & Heward (2020), Applied Behavior Analysis (3rd ed.), and BACB publications. Arabic terminology varies between countries; this list uses common usage."
+  takeaways: Key takeaways
+  sources: Sources
+  ai_note_prefix: "Researched and drafted with AI assistance; reviewed and approved by Hussein on "
+  ai_note_suffix: "."
+  more_in: "More in "
 
   hero_eyebrow: "Applied Behavior Analysis · Atlanta, GA"
   hero_title: "Learning the science of behavior, one step at a time."
@@ -93,6 +117,30 @@ ar:
   nav_about: عنّي
   nav_blog: المدونة
   nav_contact: تواصل
+  library_url: /ar/library/
+  glossary_url: /ar/glossary/
+  nav_library: المكتبة
+  library_eyebrow: المكتبة
+  library_title: مكتبة ABA Notes
+  library_lede: "مقالات قصيرة وموثّقة عن تحليل السلوك التطبيقي، مرتّبة حسب الموضوع. كل مقال يذكر مصادره في نهايته."
+  library_empty: مقالات هذا القسم في الطريق.
+  library_count_one: مقال
+  library_count_many: مقالات
+  browse_library: "تصفّح المكتبة ←"
+  glossary_eyebrow: المصطلحات
+  glossary_title: مصطلحات ABA بالعربية والإنجليزية
+  glossary_lede: "تعريفات مبسّطة لأشهر مصطلحات تحليل السلوك التطبيقي، مع المقابل العربي لكل مصطلح."
+  glossary_search: "ابحث عن مصطلح…"
+  glossary_none: لا توجد مصطلحات مطابقة.
+  glossary_read: "اقرأ المقال ←"
+  glossary_cta_title: قاموس مصطلحات ABA
+  glossary_cta_text: "أشهر مصطلحات ABA ومقابلها بالعربية."
+  glossary_note: "التعريفات مكتوبة بلغة مبسّطة اعتماداً على المراجع الأساسية في المجال، ومنها كتاب Cooper وHeron وHeward (2020) «Applied Behavior Analysis» (الطبعة الثالثة)، ومنشورات BACB. تختلف المصطلحات العربية من بلد لآخر، وهذه القائمة تستخدم الأكثر شيوعاً."
+  takeaways: أهم النقاط
+  sources: المصادر
+  ai_note_prefix: "أُعدّ هذا المقال بمساعدة أدوات الذكاء الاصطناعي في البحث والصياغة، وراجعه حسين ووافق على نشره في "
+  ai_note_suffix: "."
+  more_in: "المزيد في "
 
   hero_eyebrow: "تحليل السلوك التطبيقي · أتلانتا، جورجيا"
   hero_title: "أتعلّم علم السلوك، خطوة بخطوة."
