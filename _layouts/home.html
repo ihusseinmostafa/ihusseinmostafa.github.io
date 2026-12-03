@@ -87,11 +87,9 @@ layout: default
         <h2>{{ t.blog_title }}</h2>
         <p class="sub">{{ t.blog_sub }}</p>
       </div>
-      <a class="link-arrow" href="{{ t.blog_url | relative_url }}">{{ t.all_posts }}</a>
+      <a class="link-arrow" href="{{ t.library_url | relative_url }}">{{ t.browse_library }}</a>
     </div>
-    <ul class="topics reveal">
-      {%- for topic in t.topics %}<li>{{ topic }}</li>{% endfor %}
-    </ul>
+    {% include topic-chips.html class="reveal" %}
     {%- assign posts = site.posts | where: "lang", lang %}
     {%- if posts.size > 0 %}
     <div class="post-grid">

@@ -6,7 +6,10 @@ layout: default
   <header class="post-hero">
     <div class="wrap narrow">
       <a class="back-link" href="{{ t.blog_url | relative_url }}">{{ t.back_to_blog }}</a>
-      {%- if page.tags.size > 0 %}
+      {%- assign ptopic = site.data.library | where: "slug", page.topic | first %}
+      {%- if ptopic %}
+      <ul class="tags"><li><a href="{{ t.library_url | append: '#' | append: ptopic.slug | relative_url }}">{{ ptopic[page.lang].name }}</a></li></ul>
+      {%- elsif page.tags.size > 0 %}
       <ul class="tags">
         {%- for tag in page.tags %}<li>{{ tag }}</li>{% endfor %}
       </ul>
@@ -34,7 +37,26 @@ layout: default
   </header>
 
   <div class="wrap narrow prose">
+    {%- if page.takeaways %}
+    <aside class="takeaways">
+      <h2>{{ t.takeaways }}</h2>
+      <ul>{% for k in page.takeaways %}<li>{{ k | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}</ul>
+    </aside>
+    {%- endif %}
 {{ content }}
+    {%- if page.sources %}
+    <section class="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">{{ t.sources }}</h2>
+      <ol>
+        {%- for s in page.sources %}
+        <li lang="en" dir="ltr">{% if s.publisher %}{{ s.publisher }}{% if s.year %} ({{ s.year }}){% endif %}. {% endif %}<a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.title }}</a></li>
+        {%- endfor %}
+      </ol>
+    </section>
+    {%- endif %}
+    {%- if page.reviewed %}
+    <p class="ai-note">{{ t.ai_note_prefix }}<time datetime="{{ page.reviewed | date_to_xmlschema }}">{% include date.html date=page.reviewed %}</time>{{ t.ai_note_suffix }}</p>
+    {%- endif %}
   </div>
 
   <footer class="wrap narrow post-footer">
@@ -54,12 +76,16 @@ layout: default
 </article>
 
 {%- assign others = site.posts | where: "lang", page.lang | where_exp: "p", "p.url != page.url" %}
+{%- if page.topic %}
+{%- assign same = others | where: "topic", page.topic %}
+{%- if same.size > 0 %}{% assign others = same %}{% endif %}
+{%- endif %}
 {%- if others.size > 0 %}
 <section class="latest more-posts">
   <div class="wrap">
     <div class="section-head split">
-      <h2>{{ t.more_posts }}</h2>
-      <a class="link-arrow" href="{{ t.blog_url | relative_url }}">{{ t.all_posts }}</a>
+      <h2>{% if ptopic and same.size > 0 %}{{ t.more_in }}{{ ptopic[page.lang].name }}{% else %}{{ t.more_posts }}{% endif %}</h2>
+      <a class="link-arrow" href="{{ t.library_url | relative_url }}">{{ t.browse_library }}</a>
     </div>
     <div class="post-grid">
       {%- for post in others limit: 3 %}{% include post-card.html post=post %}{% endfor %}

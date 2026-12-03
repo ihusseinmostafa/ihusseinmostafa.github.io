@@ -1,0 +1,54 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- if page.lang == "ar" %}{% assign terms = site.data.glossary | sort: "ar" %}{% else %}{% assign terms = site.data.glossary | sort: "en" %}{% endif -%}
+<section class="page-hero">
+  <div class="wrap narrow">
+    <p class="eyebrow">{{ t.glossary_eyebrow }}</p>
+    <h1>{{ t.glossary_title }}</h1>
+    <p class="lede">{{ t.glossary_lede }}</p>
+    <label class="glossary-search">
+      <span class="sr-only">{{ t.glossary_search }}</span>
+      <input type="search" placeholder="{{ t.glossary_search }}" data-glossary-search>
+    </label>
+  </div>
+</section>
+<section class="glossary-section">
+  <div class="wrap narrow">
+    <dl class="glossary" data-glossary>
+      {%- for g in terms %}
+      <div class="g-item" id="{{ g.id }}" data-terms="{{ g.en | downcase | escape }} {{ g.ar | escape }}">
+        <dt><span class="g-en" lang="en" dir="ltr">{{ g.en }}</span><span class="g-ar" lang="ar" dir="rtl">{{ g.ar }}</span></dt>
+        <dd>
+          {% if page.lang == "ar" %}{{ g.def_ar }}{% else %}{{ g.def_en }}{% endif %}
+          {%- if g.post %}
+          {%- assign gp = site.posts | where: "ref", g.post | where: "lang", page.lang | first %}
+          {%- if gp %} <a href="{{ gp.url | relative_url }}">{{ t.glossary_read }}</a>{% endif %}
+          {%- endif %}
+        </dd>
+      </div>
+      {%- endfor %}
+    </dl>
+    <p class="empty" data-glossary-none hidden>{{ t.glossary_none }}</p>
+    <p class="glossary-note">{{ t.glossary_note }}</p>
+  </div>
+</section>
+<script>
+(function () {
+  var input = document.querySelector('[data-glossary-search]');
+  var items = document.querySelectorAll('[data-glossary] .g-item');
+  var none = document.querySelector('[data-glossary-none]');
+  if (!input) return;
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function (el) {
+      var hit = !q || el.getAttribute('data-terms').indexOf(q) !== -1 || el.textContent.toLowerCase().indexOf(q) !== -1;
+      el.hidden = !hit;
+      if (hit) shown++;
+    });
+    none.hidden = shown !== 0;
+  });
+})();
+</script>

@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+<section class="page-hero">
+  <div class="wrap narrow">
+    <p class="eyebrow">{{ t.library_eyebrow }}</p>
+    <h1>{{ t.library_title }}</h1>
+    <p class="lede">{{ t.library_lede }}</p>
+    <ul class="topics">
+      {%- for tp in site.data.library %}<li><a href="#{{ tp.slug }}">{{ tp[page.lang].name }}</a></li>{% endfor %}
+      <li><a href="{{ t.glossary_url | relative_url }}">{{ t.glossary_cta_title }}</a></li>
+    </ul>
+  </div>
+</section>
+<section class="library">
+  <div class="wrap narrow">
+    {%- for tp in site.data.library %}
+    {%- assign items = site.posts | where: "lang", page.lang | where: "topic", tp.slug %}
+    <section class="lib-topic" id="{{ tp.slug }}">
+      <div class="lib-head">
+        <h2>{{ tp[page.lang].name }}</h2>
+        <span class="lib-count">{{ items.size }} {% if items.size == 1 %}{{ t.library_count_one }}{% else %}{{ t.library_count_many }}{% endif %}</span>
+      </div>
+      <p class="lib-desc">{{ tp[page.lang].desc }}</p>
+      {%- if items.size > 0 %}
+      <ol class="lib-list">
+        {%- for post in items %}
+        <li>
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          <span class="lib-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{% include date.html date=post.date %}</time> · {% include reading-time.html content=post.content %}</span>
+        </li>
+        {%- endfor %}
+      </ol>
+      {%- else %}
+      <p class="empty">{{ t.library_empty }}</p>
+      {%- endif %}
+    </section>
+    {%- endfor %}
+    <a class="glossary-cta" href="{{ t.glossary_url | relative_url }}">
+      <strong>{{ t.glossary_cta_title }}</strong>
+      <span>{{ t.glossary_cta_text }}</span>
+    </a>
+  </div>
+</section>
