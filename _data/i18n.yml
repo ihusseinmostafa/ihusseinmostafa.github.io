@@ -16,6 +16,31 @@ en:
   library_url: /library/
   glossary_url: /glossary/
   nav_library: Library
+  books_url: /books/
+  nav_books: Books
+  books_eyebrow: Books & guides
+  books_title: Free books and guides on ABA
+  books_lede: "Hand-picked books, official guides and classic papers you can read for free, legally. Each one links to its official source, with a short note on why it's worth reading."
+  books_filter_label: Filter resources
+  books_filter_all: All
+  books_filter_arabic: In Arabic
+  books_types:
+    book: Books
+    guide: Official guides
+    paper: Classic papers
+  books_levels:
+    beginner: Beginner
+    intermediate: Intermediate
+    advanced: Advanced
+  books_langs:
+    en: English
+    ar: Arabic
+  books_read: "Read free at"
+  books_none: No resources match this filter yet.
+  books_note: "Every resource here is offered free by its publisher, author, a foundation, a government agency or PubMed Central. We link to the official source and never host copies of copyrighted books."
+  books_suggest: "Know a free resource that belongs here? Suggest it →"
+  books_cta_title: Free books & guides
+  books_cta_text: "Books, official BACB guides and classic papers you can read for free."
   library_eyebrow: Library
   library_title: The ABA Notes library
   library_lede: "Short, sourced articles on Applied Behavior Analysis, organized by topic. Every article lists its sources at the end."
@@ -118,6 +143,31 @@ ar:
   library_url: /ar/library/
   glossary_url: /ar/glossary/
   nav_library: المكتبة
+  books_url: /ar/books/
+  nav_books: الكتب
+  books_eyebrow: كتب وأدلة
+  books_title: كتب وأدلة مجانية في ABA
+  books_lede: "كتب وأدلة رسمية وأوراق علمية كلاسيكية مختارة، يمكنك قراءتها مجاناً وبشكل قانوني. كل مصدر مرتبط بموقعه الرسمي، مع ملاحظة قصيرة عن فائدته."
+  books_filter_label: تصفية المصادر
+  books_filter_all: الكل
+  books_filter_arabic: بالعربية
+  books_types:
+    book: كتب
+    guide: أدلة رسمية
+    paper: أوراق كلاسيكية
+  books_levels:
+    beginner: مبتدئ
+    intermediate: متوسط
+    advanced: متقدّم
+  books_langs:
+    en: بالإنجليزية
+    ar: بالعربية
+  books_read: "اقرأه مجاناً على"
+  books_none: لا توجد مصادر مطابقة لهذا الاختيار حتى الآن.
+  books_note: "كل مصدر هنا متاح مجاناً من ناشره أو مؤلفه أو مؤسسة أو جهة حكومية أو PubMed Central. نضع رابط المصدر الرسمي فقط، ولا نرفع نسخاً من كتب محمية بحقوق النشر."
+  books_suggest: "تعرف مصدراً مجانياً يستحق أن يكون هنا؟ اقترحه ←"
+  books_cta_title: كتب وأدلة مجانية
+  books_cta_text: "كتب، وأدلة BACB الرسمية، وأوراق علمية كلاسيكية تقرؤها مجاناً."
   library_eyebrow: المكتبة
   library_title: مكتبة ABA Notes
   library_lede: "مقالات قصيرة وموثّقة عن تحليل السلوك التطبيقي، مرتّبة حسب الموضوع. كل مقال يذكر مصادره في نهايته."

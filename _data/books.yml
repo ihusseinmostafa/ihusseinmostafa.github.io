@@ -1,0 +1,158 @@
+# Free books, official guides and classic papers.
+# Only link to the official, legal free source (publisher, author, foundation, government, PubMed Central).
+# type: book | guide | paper   level: beginner | intermediate | advanced   lang: language of the resource
+- id: rbt-handbook
+  type: guide
+  topic: rbt
+  level: beginner
+  lang: en
+  format: PDF
+  title: RBT Handbook
+  author: Behavior Analyst Certification Board (BACB)
+  year: Updated regularly
+  publisher: BACB
+  url: "https://www.bacb.com/rbt-handbook/"
+  license: Free from the BACB
+  summary_en: "The official guide to earning and keeping the RBT credential: eligibility, the 40-hour training, the competency assessment, the exam, and supervision. This link always opens the current version."
+  summary_ar: "الدليل الرسمي للحصول على شهادة RBT والحفاظ عليها: شروط التقديم، وتدريب الـ 40 ساعة، وتقييم الكفاءة، والاختبار، والإشراف. الرابط يفتح دائماً أحدث نسخة."
+- id: rbt-test-content-outline
+  type: guide
+  topic: rbt
+  level: beginner
+  lang: en
+  format: PDF
+  title: RBT Test Content Outline (3rd ed.)
+  author: Behavior Analyst Certification Board (BACB)
+  year: 2024
+  publisher: BACB
+  url: "https://bacb.com/wp-content/uploads/2023/12/RBT-3rd-Edition-Test-Content-Outline-240903-a.pdf"
+  license: Free from the BACB
+  summary_en: "The official list of what the RBT exam covers starting in 2026: the content areas and tasks an RBT is expected to know. The best map for planning your study."
+  summary_ar: "القائمة الرسمية لما يغطيه اختبار RBT بدءاً من 2026: المجالات والمهام التي يُتوقَّع أن يعرفها فني السلوك. أفضل خريطة لتنظيم المذاكرة."
+- id: rbt-ethics-code
+  type: guide
+  topic: rbt
+  level: beginner
+  lang: en
+  format: PDF
+  title: RBT Ethics Code (2.0)
+  author: Behavior Analyst Certification Board (BACB)
+  year: 2022
+  publisher: BACB
+  url: "https://www.bacb.com/wp-content/RBT-Ethics-Code"
+  license: Free from the BACB
+  summary_en: "The ethical standards every RBT applicant and certificant must follow, including confidentiality, professional conduct, and working under supervision."
+  summary_ar: "المعايير الأخلاقية التي يلتزم بها كل متقدّم لشهادة RBT وكل حاملٍ لها، ومنها السرية، والسلوك المهني، والعمل تحت الإشراف."
+- id: cdc-milestones-arabic
+  type: guide
+  topic: families
+  level: beginner
+  lang: ar
+  format: PDF
+  title: "قوائم معالم النمو"
+  subtitle: "CDC Milestone Checklists, Arabic edition"
+  author: U.S. Centers for Disease Control and Prevention (CDC)
+  year: 2025
+  publisher: CDC
+  url: "https://www.cdc.gov/act-early/media/pdfs/2025/11/cdc-milestone-checklists-ltsae-arabic.pdf"
+  license: Free from the CDC
+  summary_en: "CDC's official developmental milestone checklists in Arabic, from 2 months to 5 years, with tips to help parents follow their child's development and talk with the child's doctor."
+  summary_ar: "قوائم CDC الرسمية لمعالم نمو الطفل باللغة العربية، من عمر شهرين حتى 5 سنوات، مع نصائح تساعد الأهل على متابعة نمو طفلهم والحديث مع طبيبه."
+- id: nimh-autism-brochure
+  type: guide
+  topic: families
+  level: beginner
+  lang: en
+  format: Web / PDF
+  title: Autism Spectrum Disorder
+  author: National Institute of Mental Health (NIMH)
+  year: Updated regularly
+  publisher: NIMH
+  url: "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder"
+  license: Free U.S. government publication
+  summary_en: "A plain-language overview from the U.S. National Institute of Mental Health covering signs, diagnosis, and treatment options for autism spectrum disorder."
+  summary_ar: "نظرة عامة بلغة مبسّطة من المعهد الوطني الأمريكي للصحة النفسية عن علامات اضطراب طيف التوحد وتشخيصه وخيارات علاجه."
+- id: openstax-psychology-2e
+  type: book
+  topic: basics
+  level: beginner
+  lang: en
+  format: Web / PDF
+  title: Psychology 2e (Chapter 6, Learning)
+  author: Spielman, Jenkins & Lovett (OpenStax)
+  year: 2020
+  publisher: OpenStax
+  url: "https://openstax.org/details/books/psychology-2e"
+  license: CC BY-NC-SA 4.0
+  summary_en: "A free, peer-reviewed introductory psychology textbook. Chapter 6 (Learning) covers classical conditioning, operant conditioning, and observational learning, a gentle starting point before ABA texts."
+  summary_ar: "كتاب جامعي مجاني ومُحكَّم في مقدمة علم النفس. الفصل السادس (التعلّم) يشرح الإشراط الكلاسيكي والإشراط الإجرائي والتعلّم بالملاحظة، وهو بداية سهلة قبل كتب ABA."
+- id: noba-conditioning-learning
+  type: book
+  topic: basics
+  level: beginner
+  lang: en
+  format: Web
+  title: Conditioning and Learning
+  author: Mark E. Bouton (Noba Project)
+  year: Updated regularly
+  publisher: Noba Project
+  url: "https://nobaproject.com/modules/conditioning-and-learning"
+  license: CC BY-NC-SA 4.0
+  summary_en: "A short, free textbook chapter by learning researcher Mark E. Bouton that explains Pavlovian and operant (instrumental) conditioning and how the two work together."
+  summary_ar: "فصل دراسي قصير ومجاني للباحث Mark E. Bouton يشرح الإشراط البافلوفي والإشراط الإجرائي (الأداتي) وكيف يعملان معاً."
+- id: keller-schoenfeld-principles
+  type: book
+  topic: basics
+  level: intermediate
+  lang: en
+  format: PDF
+  title: "Principles of Psychology: A Systematic Text in the Science of Behavior"
+  author: Fred S. Keller & William N. Schoenfeld
+  year: 1950
+  publisher: B. F. Skinner Foundation
+  url: "https://bfskinner.org/wp-content/uploads/2014/06/Principles+of+Psychology.pdf"
+  license: Free PDF from the B. F. Skinner Foundation
+  summary_en: "A classic 1950 textbook that builds psychology from the basic principles of respondent and operant conditioning described by Skinner. The B. F. Skinner Foundation offers its 1995 reprint as a free PDF."
+  summary_ar: "كتاب جامعي كلاسيكي صدر عام 1950، يبني علم النفس على مبادئ الإشراط الاستجابي والإجرائي كما وصفها سكينر. تتيح مؤسسة B. F. Skinner طبعة 1995 منه مجاناً بصيغة PDF."
+- id: baer-wolf-risley-1968
+  type: paper
+  topic: basics
+  level: intermediate
+  lang: en
+  format: Web / PDF
+  title: Some Current Dimensions of Applied Behavior Analysis
+  author: Baer, Wolf & Risley (Journal of Applied Behavior Analysis)
+  year: 1968
+  publisher: PubMed Central
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1310980/"
+  license: Free full text on PubMed Central
+  summary_en: "The founding paper that defined applied behavior analysis by seven dimensions: applied, behavioral, analytic, technological, conceptually systematic, effective, and generality."
+  summary_ar: "الورقة المؤسِّسة التي عرّفت تحليل السلوك التطبيقي بسبعة أبعاد: تطبيقي، وسلوكي، وتحليلي، وتقني، ومنهجي مفاهيمياً، وفعّال، وقابل للتعميم."
+- id: baer-wolf-risley-1987
+  type: paper
+  topic: basics
+  level: intermediate
+  lang: en
+  format: Web / PDF
+  title: Some Still-Current Dimensions of Applied Behavior Analysis
+  author: Baer, Wolf & Risley (Journal of Applied Behavior Analysis)
+  year: 1987
+  publisher: PubMed Central
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1286071/"
+  license: Free full text on PubMed Central
+  summary_en: "Twenty years later, the same authors revisit their seven dimensions and discuss how the field had grown and what still needed work."
+  summary_ar: "بعد عشرين عاماً، يعود المؤلفون أنفسهم إلى الأبعاد السبعة ليناقشوا كيف تطوّر المجال وما الذي ما زال يحتاج إلى عمل."
+- id: wolf-1978-social-validity
+  type: paper
+  topic: basics
+  level: intermediate
+  lang: en
+  format: Web / PDF
+  title: "Social Validity: The Case for Subjective Measurement"
+  author: Montrose M. Wolf (Journal of Applied Behavior Analysis)
+  year: 1978
+  publisher: PubMed Central
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1311293/"
+  license: Free full text on PubMed Central
+  summary_en: "Introduced social validity: asking whether a program's goals, procedures, and results actually matter to the people it serves."
+  summary_ar: "قدّمت مفهوم الصدق الاجتماعي: أن نسأل هل أهداف البرنامج وإجراءاته ونتائجه مهمة فعلاً للأشخاص الذين يخدمهم."
