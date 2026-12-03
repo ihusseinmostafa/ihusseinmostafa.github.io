@@ -1,0 +1,38 @@
+# Topic backlog for the weekly automation.
+# status: planned -> scheduled (set publish date when approved and uploaded).
+# The automation picks the next planned topics, mixing categories through the week.
+- {id: what-is-aba, topic: basics, en: "What is Applied Behavior Analysis (ABA)?", ar: "ما هو تحليل السلوك التطبيقي (ABA)؟", status: planned}
+- {id: what-is-an-rbt, topic: rbt, en: "What a Registered Behavior Technician (RBT) does", ar: "ماذا يفعل فني السلوك المسجَّل (RBT)؟", status: planned}
+- {id: abc-model, topic: basics, en: "The ABC model: antecedent, behavior, consequence", ar: "نموذج ABC: المثير السابق والسلوك والنتيجة", status: planned}
+- {id: how-to-become-an-rbt, topic: career, en: "How to become an RBT: the steps", ar: "كيف تصبح فني سلوك مسجَّلاً (RBT): الخطوات", status: planned}
+- {id: reinforcement-basics, topic: basics, en: "Reinforcement explained: positive and negative", ar: "شرح التعزيز: الإيجابي والسلبي", status: planned}
+- {id: what-to-expect-aba, topic: families, en: "What families can expect when ABA services start", ar: "ماذا تتوقّع الأسرة عند بدء خدمات ABA؟", status: planned}
+- {id: continuous-measurement, topic: rbt, en: "Measuring behavior: frequency, rate, duration, latency", ar: "قياس السلوك: التكرار والمعدّل والمدة وزمن الكمون", status: planned}
+- {id: seven-dimensions, topic: basics, en: "The 7 dimensions of ABA", ar: "الأبعاد السبعة لتحليل السلوك التطبيقي", status: planned}
+- {id: negative-reinforcement-vs-punishment, topic: basics, en: "Negative reinforcement is not punishment", ar: "التعزيز السلبي ليس عقاباً", status: planned}
+- {id: discontinuous-measurement, topic: rbt, en: "Interval recording and momentary time sampling", ar: "التسجيل بالفترات والعيّنات الزمنية اللحظية", status: planned}
+- {id: questions-to-ask-provider, topic: families, en: "Questions families can ask an ABA provider", ar: "أسئلة يمكن للأسرة طرحها على مقدّم خدمات ABA", status: planned}
+- {id: functions-of-behavior, topic: basics, en: "The four functions of behavior", ar: "الوظائف الأربع للسلوك", status: planned}
+- {id: rbt-to-bcba, topic: career, en: "From RBT to BCBA: how the path works", ar: "من RBT إلى BCBA: كيف يسير الطريق", status: planned}
+- {id: reading-aba-graphs, topic: rbt, en: "How to read a line graph in ABA", ar: "كيف تقرأ الرسم البياني الخطّي في ABA", status: planned}
+- {id: extinction-burst, topic: basics, en: "Extinction and the extinction burst", ar: "الإطفاء وانفجار الإطفاء", status: planned}
+- {id: preference-assessments, topic: rbt, en: "Preference assessments: finding what motivates a learner", ar: "تقييم التفضيلات: معرفة ما يحفّز المتعلّم", status: planned}
+- {id: caregiver-involvement, topic: families, en: "Why caregiver training is part of ABA", ar: "لماذا يُعدّ تدريب مقدّمي الرعاية جزءاً من ABA", status: planned}
+- {id: operational-definitions, topic: basics, en: "Operational definitions: describing behavior clearly", ar: "التعريفات الإجرائية: وصف السلوك بوضوح", status: planned}
+- {id: discrete-trial-training, topic: rbt, en: "Discrete Trial Training (DTT) explained", ar: "شرح التدريب بالمحاولات المنفصلة (DTT)", status: planned}
+- {id: bcaba-vs-bcba, topic: career, en: "BCaBA vs. BCBA: what's the difference?", ar: "ما الفرق بين BCaBA وBCBA؟", status: planned}
+- {id: natural-environment-teaching, topic: rbt, en: "Natural Environment Teaching (NET)", ar: "التعليم في البيئة الطبيعية (NET)", status: planned}
+- {id: motivating-operations, topic: basics, en: "Motivating operations: why motivation changes", ar: "العمليات الدافعة: لماذا يتغيّر الدافع", status: planned}
+- {id: evidence-based-practice, topic: families, en: "What \"evidence-based\" means in ABA", ar: "ماذا يعني «قائم على الأدلة» في ABA", status: planned}
+- {id: prompting-and-fading, topic: rbt, en: "Prompts and prompt fading", ar: "التلقين والسحب التدريجي للتلقين", status: planned}
+- {id: generalization-maintenance, topic: basics, en: "Generalization and maintenance of skills", ar: "تعميم المهارات والمحافظة عليها", status: planned}
+- {id: rbt-exam, topic: career, en: "How the RBT exam works", ar: "كيف يسير اختبار RBT", status: planned}
+- {id: task-analysis-chaining, topic: rbt, en: "Task analysis and chaining", ar: "تحليل المهمة والتسلسل", status: planned}
+- {id: bilingual-families, topic: families, en: "Bilingual families and therapy: what research says about home language", ar: "الأسر ثنائية اللغة والعلاج: ماذا تقول الأبحاث عن لغة البيت", status: planned}
+- {id: stimulus-control, topic: basics, en: "Stimulus control and discriminative stimuli", ar: "ضبط المثير والمثيرات التمييزية", status: planned}
+- {id: token-economies, topic: rbt, en: "Token economies", ar: "نظام الرموز (الاقتصاد الرمزي)", status: planned}
+- {id: objective-session-notes, topic: rbt, en: "Writing objective session notes", ar: "كتابة ملاحظات الجلسة بموضوعية", status: planned}
+- {id: aba-masters-programs, topic: career, en: "Choosing an ABA master's program", ar: "كيف تختار برنامج ماجستير في ABA", status: planned}
+- {id: rbt-ethics, topic: rbt, en: "RBT ethics basics: confidentiality and social media", ar: "أساسيات أخلاقيات RBT: السرية ووسائل التواصل", status: planned}
+- {id: rbt-supervision, topic: rbt, en: "How RBT supervision works", ar: "كيف يعمل الإشراف على RBT", status: planned}
+- {id: aba-glossary-week, topic: basics, en: "10 ABA terms every beginner should know", ar: "10 مصطلحات في ABA يحتاجها كل مبتدئ", status: planned}

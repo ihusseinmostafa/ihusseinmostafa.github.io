@@ -1,0 +1,53 @@
+<!doctype html>
+<!-- Article card (1200x630) for LinkedIn posts and link previews.
+     Open as card-template.html?lang=en&topic=ABA%20Basics&title=... and screenshot at 1200x630. -->
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&family=Caveat:wght@700&family=IBM+Plex+Sans+Arabic:wght@600;700&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; padding: 0; }
+  body { width: 1200px; height: 630px; overflow: hidden; background: #FFF6E9; font-family: Poppins, sans-serif; }
+  .card { position: relative; box-sizing: border-box; width: 1200px; height: 630px; padding: 70px 80px; display: flex; flex-direction: column; }
+  .topic { align-self: flex-start; background: #FBE3D9; color: #C24F2F; font-weight: 600; font-size: 26px; padding: 8px 22px; border-radius: 999px; }
+  .title { margin-top: 34px; width: 720px; color: #127A73; font-weight: 800; font-size: 64px; line-height: 1.12; }
+  .foot { margin-top: auto; display: flex; align-items: baseline; gap: 22px; }
+  .wm { font-size: 46px; font-weight: 800; color: #127A73; }
+  .wm span { font-family: Caveat, cursive; font-weight: 700; font-size: 58px; color: #EF6F4C; margin-inline-start: 10px; }
+  .url { font-size: 24px; color: #5B6863; font-weight: 600; }
+  .note { position: absolute; top: 120px; inset-inline-end: 70px; width: 300px; height: 300px; background: #FFD95A; transform: rotate(4deg); box-shadow: 10px 14px 0 rgba(0,0,0,.07); }
+  .note::after { content: ""; position: absolute; right: 0; bottom: 0; border-style: solid; border-width: 0 0 44px 44px; border-color: transparent transparent #FFF6E9 #F2B92E; }
+  .tape { position: absolute; top: -18px; left: 105px; width: 92px; height: 36px; background: rgba(255,255,255,.65); transform: rotate(-5deg); }
+  .abc { position: absolute; top: 102px; left: 22px; display: flex; align-items: center; gap: 8px; }
+  .abc b { width: 70px; height: 70px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 34px; font-weight: 800; font-family: Poppins, sans-serif; }
+  .abc i { width: 18px; height: 5px; background: #2D3436; border-radius: 3px; }
+  html[lang="ar"] body { font-family: "IBM Plex Sans Arabic", sans-serif; }
+  html[lang="ar"] .card { direction: rtl; }
+  html[lang="ar"] .title { font-family: "IBM Plex Sans Arabic", sans-serif; font-weight: 700; line-height: 1.35; }
+  html[lang="ar"] .topic { font-family: "IBM Plex Sans Arabic", sans-serif; }
+  html[lang="ar"] .note { transform: rotate(-4deg); }
+  html[lang="ar"] .abc { direction: ltr; }
+  .wm, .url { direction: ltr; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="topic" id="topic"></div>
+  <div class="title" id="title"></div>
+  <div class="foot"><div class="wm">ABA<span>Notes</span></div><div class="url">husseinhusseinmostafa.work</div></div>
+  <div class="note"><div class="tape"></div><div class="abc"><b style="background:#127A73">A</b><i></i><b style="background:#EF6F4C">B</b><i></i><b style="background:#127A73">C</b></div></div>
+</div>
+<script>
+  var q = new URLSearchParams(location.search);
+  var lang = q.get('lang') || 'en';
+  document.documentElement.lang = lang;
+  document.getElementById('topic').textContent = q.get('topic') || '';
+  var t = document.getElementById('title');
+  t.textContent = q.get('title') || '';
+  document.fonts.ready.then(function () {
+    var size = 64;
+    while (t.scrollHeight > 300 && size > 36) { size -= 2; t.style.fontSize = size + 'px'; }
+  });
+</script>
+</body>
+</html>

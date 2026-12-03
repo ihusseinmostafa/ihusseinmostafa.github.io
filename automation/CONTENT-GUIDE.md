@@ -1,0 +1,92 @@
+# ABA Notes: content guide
+
+The rules every article on husseinhusseinmostafa.work follows, whether written by Hussein or drafted by the weekly automation. If a draft breaks a rule, fix it or drop it.
+
+## Who is writing, and to whom
+
+- Author: Hussein Mostafa, a student completing the 40-hour RBT training in metro Atlanta. **He is not yet an RBT, BCaBA or BCBA.** Never write as if he were, never use those letters after his name, never imply he provides services.
+- Readers: people new to ABA (students, career changers, Arabic-speaking families in the U.S., future RBTs).
+- Voice: clear, warm, plain language. Explain every technical term the first time. Short paragraphs. "I'm learning that…" is fine; "you should do X with your child" is not.
+
+## Safety rules (non-negotiable)
+
+1. **Educational only.** No clinical advice, no recommendations for a specific person, no diagnosis, no claims about what will work for a particular child.
+2. **No cure or guarantee language.** Avoid "cure", "fix", "recover from autism", "proven to work for every child". Say what the evidence shows and where it is limited or debated.
+3. **Respectful language.** Never "suffers from" or "afflicted". Describe autism and disability neutrally. When it matters, note that some people prefer identity-first ("autistic person") and others person-first ("person with autism").
+4. **No client information, ever.** No real stories about clients or families, even anonymized (BACB/RBT ethics, HIPAA). Examples must be clearly hypothetical and generic ("for example, a learner who…").
+5. **No medical, legal, or insurance advice.** Families can be pointed to official sources (their state, insurer, the BACB) instead.
+6. **Avoid controversy-bait.** Do not attack people, providers, or organizations. If a topic is debated in the field, present it fairly with sources, or skip it.
+7. **Every factual claim must be traceable to a listed source.** If it cannot be sourced, cut it.
+8. **No copying.** Write in your own words. Direct quotes only when essential, under 25 words, in quotation marks, credited. No images from other sites.
+
+## Sources
+
+- At least **3** and at most **8** sources per article, listed in the front matter `sources:` (the site renders them at the end of the article with links).
+- Allowed: BACB (bacb.com), ABAI (abainternational.org), peer-reviewed journals (PubMed/PMC, Journal of Applied Behavior Analysis, Behavior Analysis in Practice, Perspectives on Behavior Science), U.S. government health sites (.gov: CDC, NIH/NICHD/NIMH, MedlinePlus), WHO, American Academy of Pediatrics (aap.org, healthychildren.org), APA, ASAT (asatonline.org), university (.edu) pages.
+- Not allowed: Wikipedia, provider/clinic marketing pages, personal blogs, forums, social media, AI-generated pages, pages you have not opened.
+- **Open every source URL** before using it. It must load (no 404, no login wall) and actually support the claim. Prefer stable official pages. Record publisher and year.
+- Textbooks (e.g. Cooper, Heron & Heward, 2020) may be cited with a link to the publisher's page.
+
+## Structure of each article
+
+- Length: 600–1,000 words in English. The Arabic version covers the same content in natural Modern Standard Arabic (not a word-for-word translation), with the English term in parentheses the first time each technical term appears, e.g. التعزيز (Reinforcement).
+- Front matter `takeaways:` 3 short bullets (shown in a box at the top).
+- Opening paragraph: what the reader will learn, using the main keyword naturally.
+- 3–5 sections with `##` headings that read like questions or clear labels.
+- One clearly hypothetical example.
+- A short "Key terms" section near the end linking to the glossary entries, e.g. `[Reinforcement](/glossary/#reinforcement)` (Arabic: `/ar/glossary/#reinforcement`).
+- Link 1–2 earlier articles from the library when relevant.
+- Do not add a "Sources" heading in the body; the layout renders `sources:` automatically.
+
+## SEO
+
+- English `title` ≤ 60 characters with the main keyword; Arabic title uses the terms Arabic speakers actually search for (e.g. "تحليل السلوك التطبيقي"، "فني السلوك"، "التوحد" when relevant).
+- `description` 140–160 characters (Arabic: similar length), unique, no clickbait.
+- File name / URL slug: short English kebab-case, the same for both languages (`what-is-aba`).
+- Use the keyword in the first paragraph and one heading. No keyword stuffing.
+
+## Front matter template
+
+```yaml
+---
+title: "What Is Applied Behavior Analysis (ABA)?"
+description: "A plain-language introduction to Applied Behavior Analysis: what it is, where it is used, and what the research says, with sources."
+topic: basics            # basics | rbt | families | career | journey
+ref: what-is-aba         # same value in the English and Arabic versions
+date: 2026-12-07 08:30:00   # Atlanta time; the site publishes it on that morning
+image: /assets/img/cards/what-is-aba-en.png
+reviewed: 2026-12-04     # the day Hussein approved it
+takeaways:
+  - "First key point."
+  - "Second key point."
+  - "Third key point."
+sources:
+  - title: "About Behavior Analysis"
+    publisher: "Behavior Analyst Certification Board (BACB)"
+    year: 2024
+    url: "https://www.bacb.com/about-behavior-analysis/"
+---
+```
+
+English file: `_posts/YYYY-MM-DD-slug.md`. Arabic file: `ar/_posts/YYYY-MM-DD-slug.md` (`image:` ends in `-ar.png`).
+
+## Glossary
+
+For each article, add any new key terms (usually 2–5) to `_data/glossary.yml` with English, Arabic, and one-sentence definitions in both languages, plus `post: <ref>`. Never duplicate an existing `id`.
+
+## LinkedIn post (one per article)
+
+Posted from the page **Hussein Mostafa | ABA Notes**, in English, with the article card image attached:
+
+```
+{One-line hook: a question or a surprising, sourced fact}
+
+{3 short lines, one per key takeaway}
+
+Read the full article (English): {EN URL}
+النسخة العربية: {AR URL}
+
+#ABA #AppliedBehaviorAnalysis #BehaviorAnalysis #{1–2 topic tags such as #RBT #BCBA #Autism}
+```
+
+Keep it under 1,000 characters. No medical claims, no emojis beyond one at most.
