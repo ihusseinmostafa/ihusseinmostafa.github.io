@@ -54,9 +54,6 @@ layout: default
       </ol>
     </section>
     {%- endif %}
-    {%- if page.reviewed %}
-    <p class="ai-note">{{ t.ai_note_prefix }}<time datetime="{{ page.reviewed | date_to_xmlschema }}">{% include date.html date=page.reviewed %}</time>{{ t.ai_note_suffix }}</p>
-    {%- endif %}
   </div>
 
   <footer class="wrap narrow post-footer">
