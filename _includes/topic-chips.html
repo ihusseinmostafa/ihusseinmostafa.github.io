@@ -1,0 +1,5 @@
+{%- assign tc = site.data.i18n[page.lang] -%}
+<ul class="topics{% if include.class %} {{ include.class }}{% endif %}">
+  {%- for tp in site.data.library %}<li><a href="{{ tc.library_url | append: '#' | append: tp.slug | relative_url }}">{{ tp[page.lang].name }}</a></li>{% endfor %}
+  <li><a href="{{ tc.glossary_url | relative_url }}">{{ tc.glossary_cta_title }}</a></li>
+</ul>

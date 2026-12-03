@@ -1,7 +1,10 @@
 {%- assign post = include.post -%}
 <article class="post-card reveal">
   <a class="post-card-link" href="{{ post.url | relative_url }}">
-    {%- if post.tags.size > 0 %}
+    {%- assign ptopic = site.data.library | where: "slug", post.topic | first %}
+    {%- if ptopic %}
+    <ul class="tags"><li>{{ ptopic[post.lang].name }}</li></ul>
+    {%- elsif post.tags.size > 0 %}
     <ul class="tags">
       {%- for tag in post.tags limit: 2 %}<li>{{ tag }}</li>{% endfor %}
     </ul>

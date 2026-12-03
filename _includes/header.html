@@ -12,6 +12,7 @@
       <a href="{{ t.home_url | relative_url }}"{% if page.url == t.home_url %} aria-current="page"{% endif %}>{{ t.nav_home }}</a>
       <a href="{{ t.about_url | relative_url }}"{% if page.url == t.about_url %} aria-current="page"{% endif %}>{{ t.nav_about }}</a>
       <a href="{{ t.blog_url | relative_url }}"{% if page.url == t.blog_url or page.layout == "post" %} aria-current="page"{% endif %}>{{ t.nav_blog }}</a>
+      <a href="{{ t.library_url | relative_url }}"{% if page.url == t.library_url or page.url == t.glossary_url %} aria-current="page"{% endif %}>{{ t.nav_library }}</a>
       <a href="{{ t.home_url | relative_url }}#contact">{{ t.nav_contact }}</a>
       <a class="lang-switch" href="{{ alt_url | relative_url }}" hreflang="{{ t.other_lang }}" lang="{{ t.other_lang }}">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg>
