@@ -3,6 +3,7 @@ title: "Why I'm starting this blog: my first steps into ABA"
 description: "After years of coaching and medical interpreting, I'm building a career in Applied Behavior Analysis — and documenting it in English and Arabic."
 tags: [Journey, RBT]
 ref: starting-journey
+topic: journey
 ---
 
 After years of coaching and then medical interpreting, I've decided to build my career in **Applied Behavior Analysis (ABA)**. This blog is where I'll document that path in public: the coursework, the vocabulary, the questions I can't answer yet, and the small wins along the way.
