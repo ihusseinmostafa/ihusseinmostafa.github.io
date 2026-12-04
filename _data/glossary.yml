@@ -90,3 +90,111 @@
   ar: محلّل السلوك المعتمد من البورد
   def_en: "A graduate-level certification in behavior analysis from the BACB."
   def_ar: "شهادة في تحليل السلوك على مستوى الدراسات العليا يمنحها مجلس BACB."
+- id: socially-significant-behavior
+  en: Socially significant behavior
+  ar: السلوك المهم اجتماعياً
+  def_en: "Behavior that matters in a person's daily life, so that changing it makes a real difference for the person and the people around them."
+  def_ar: "سلوك له أهمية في حياة الشخص اليومية، بحيث يُحدث تغييره فرقاً حقيقياً له ولمن حوله."
+  post: what-is-aba
+- id: rbt-supervisor
+  en: RBT Supervisor
+  ar: مشرف فني السلوك
+  def_en: "A qualified professional who directs and oversees an RBT's work and is responsible for the services the RBT provides."
+  def_ar: "مختص مؤهَّل يوجّه عمل فني السلوك ويشرف عليه، ويكون مسؤولاً عن الخدمات التي يقدّمها."
+  post: what-is-an-rbt
+- id: ongoing-supervision
+  en: Ongoing supervision
+  ar: الإشراف المستمر
+  def_en: "Regular supervision an RBT must receive while practicing; the BACB requires at least 5% of monthly service hours."
+  def_ar: "إشراف منتظم يجب أن يحصل عليه فني السلوك أثناء عمله؛ ويشترط مجلس BACB ألا يقل عن 5% من ساعات الخدمة الشهرية."
+  post: what-is-an-rbt
+- id: abc-data
+  en: ABC data
+  ar: بيانات ABC
+  def_en: "A record of the antecedent, behavior and consequence each time a behavior occurs, used to look for patterns."
+  def_ar: "تسجيل للمثير السابق والسلوك والنتيجة في كل مرة يحدث فيها السلوك، ويُستخدم للبحث عن الأنماط."
+  post: abc-model
+- id: function-of-behavior
+  en: Function of behavior
+  ar: وظيفة السلوك
+  def_en: "What a behavior achieves for the person, such as getting attention or an item, escaping a task, or sensory stimulation."
+  def_ar: "ما يحقّقه السلوك للشخص، مثل الحصول على الاهتمام أو على شيء، أو الهروب من مهمة، أو الإثارة الحسّية."
+  post: abc-model
+- id: functional-analysis
+  en: Functional analysis
+  ar: التحليل الوظيفي
+  def_en: "An assessment in which conditions are deliberately and carefully arranged to test which consequences maintain a behavior."
+  def_ar: "تقييم تُرتَّب فيه الظروف بشكل مقصود ومنظَّم لاختبار أي النتائج تحافظ على استمرار السلوك."
+  post: abc-model
+- id: rbt-40-hour-training
+  en: RBT 40-hour training
+  ar: تدريب الـ40 ساعة لفني السلوك
+  def_en: "The training required before applying for RBT certification: at least 40 hours following the BACB curriculum, completed in 5 to 180 days."
+  def_ar: "التدريب المطلوب قبل التقدّم لشهادة RBT: 40 ساعة على الأقل وفق منهج BACB، تُكمَل خلال مدة بين 5 أيام و180 يوماً."
+  post: how-to-become-an-rbt
+- id: initial-competency-assessment
+  en: Initial competency assessment
+  ar: تقييم الكفاءة الأولي
+  def_en: "A hands-on assessment, done after the 40-hour training, in which a qualified assessor confirms the applicant can perform RBT tasks."
+  def_ar: "تقييم عملي يُجرى بعد تدريب الـ40 ساعة، يتأكّد فيه مُقيِّم مؤهَّل من أن المتقدّم يستطيع أداء مهام فني السلوك."
+  post: how-to-become-an-rbt
+- id: reinforcer
+  en: Reinforcer
+  ar: المعزِّز
+  def_en: "Something that, when it follows a behavior, makes that behavior more likely to happen again. It is defined by its effect, not by whether it seems pleasant."
+  def_ar: "شيء إذا جاء بعد السلوك جعله أكثر احتمالاً للتكرار. ويُعرَّف بأثره، لا بكونه يبدو لطيفاً."
+  post: reinforcement-basics
+- id: automatic-reinforcement
+  en: Automatic reinforcement
+  ar: التعزيز التلقائي
+  def_en: "Reinforcement produced by the behavior itself, such as a sensation, without anyone else delivering it."
+  def_ar: "تعزيز ينتج عن السلوك نفسه، مثل إحساس معيّن، دون أن يقدّمه شخص آخر."
+  post: reinforcement-basics
+- id: certificant-registry
+  en: BACB Certificant Registry
+  ar: سجل حاملي شهادات BACB
+  def_en: "A free public search on the BACB website showing a practitioner's certification status and any reportable disciplinary actions."
+  def_ar: "بحث عام ومجاني على موقع BACB يُظهر حالة شهادة الممارس وأي إجراءات تأديبية يجب الإبلاغ عنها."
+  post: what-to-expect-aba
+- id: behavior-intervention-plan
+  en: Behavior intervention plan (BIP)
+  ar: خطة التدخّل السلوكي
+  def_en: "A written plan that describes the behaviors being targeted, the strategies to use, and how progress will be measured."
+  def_ar: "خطة مكتوبة تصف السلوكيات المستهدفة، والاستراتيجيات المستخدمة، وطريقة قياس التقدّم."
+  post: what-to-expect-aba
+- id: continuous-measurement
+  en: Continuous measurement
+  ar: القياس المستمر
+  def_en: "Recording every instance of a behavior during an observation period, for example with frequency, duration or latency."
+  def_ar: "تسجيل كل مرة يحدث فيها السلوك خلال فترة الملاحظة، مثلاً بالتكرار أو المدة أو زمن الكمون."
+  post: continuous-measurement
+- id: frequency
+  en: Frequency (count)
+  ar: التكرار (العدد)
+  def_en: "The number of times a behavior occurs during an observation."
+  def_ar: "عدد مرات حدوث السلوك خلال فترة الملاحظة."
+  post: continuous-measurement
+- id: rate
+  en: Rate
+  ar: المعدّل
+  def_en: "The count of a behavior divided by the observation time, for example responses per minute."
+  def_ar: "عدد مرات السلوك مقسوماً على زمن الملاحظة، مثل عدد الاستجابات في الدقيقة."
+  post: continuous-measurement
+- id: duration
+  en: Duration
+  ar: المدة
+  def_en: "How long a behavior lasts, from the moment it starts to the moment it stops."
+  def_ar: "طول استمرار السلوك، من لحظة بدايته إلى لحظة انتهائه."
+  post: continuous-measurement
+- id: latency
+  en: Latency
+  ar: زمن الكمون
+  def_en: "The time between a cue, such as an instruction, and the start of the behavior."
+  def_ar: "الوقت بين إشارة ما، مثل تعليمة، وبداية السلوك."
+  post: continuous-measurement
+- id: interresponse-time
+  en: Interresponse time (IRT)
+  ar: الزمن بين الاستجابات
+  def_en: "The time between the end of one response and the start of the next one."
+  def_ar: "الوقت بين نهاية استجابة وبداية الاستجابة التالية."
+  post: continuous-measurement
