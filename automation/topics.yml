@@ -1,13 +1,13 @@
 # Topic backlog for the weekly automation.
 # status: planned -> scheduled (set publish date when approved and uploaded).
 # The automation picks the next planned topics, mixing categories through the week.
-- {id: what-is-aba, topic: basics, en: "What is Applied Behavior Analysis (ABA)?", ar: "ما هو تحليل السلوك التطبيقي (ABA)؟", status: planned}
-- {id: what-is-an-rbt, topic: rbt, en: "What a Registered Behavior Technician (RBT) does", ar: "ماذا يفعل فني السلوك المسجَّل (RBT)؟", status: planned}
-- {id: abc-model, topic: basics, en: "The ABC model: antecedent, behavior, consequence", ar: "نموذج ABC: المثير السابق والسلوك والنتيجة", status: planned}
-- {id: how-to-become-an-rbt, topic: career, en: "How to become an RBT: the steps", ar: "كيف تصبح فني سلوك مسجَّلاً (RBT): الخطوات", status: planned}
-- {id: reinforcement-basics, topic: basics, en: "Reinforcement explained: positive and negative", ar: "شرح التعزيز: الإيجابي والسلبي", status: planned}
-- {id: what-to-expect-aba, topic: families, en: "What families can expect when ABA services start", ar: "ماذا تتوقّع الأسرة عند بدء خدمات ABA؟", status: planned}
-- {id: continuous-measurement, topic: rbt, en: "Measuring behavior: frequency, rate, duration, latency", ar: "قياس السلوك: التكرار والمعدّل والمدة وزمن الكمون", status: planned}
+- {id: what-is-aba, topic: basics, en: "What is Applied Behavior Analysis (ABA)?", ar: "ما هو تحليل السلوك التطبيقي (ABA)؟", status: scheduled, date: 2026-12-04}
+- {id: what-is-an-rbt, topic: rbt, en: "What a Registered Behavior Technician (RBT) does", ar: "ماذا يفعل فني السلوك المسجَّل (RBT)؟", status: scheduled, date: 2026-12-05}
+- {id: abc-model, topic: basics, en: "The ABC model: antecedent, behavior, consequence", ar: "نموذج ABC: المثير السابق والسلوك والنتيجة", status: scheduled, date: 2026-12-06}
+- {id: how-to-become-an-rbt, topic: career, en: "How to become an RBT: the steps", ar: "كيف تصبح فني سلوك مسجَّلاً (RBT): الخطوات", status: scheduled, date: 2026-12-07}
+- {id: reinforcement-basics, topic: basics, en: "Reinforcement explained: positive and negative", ar: "شرح التعزيز: الإيجابي والسلبي", status: scheduled, date: 2026-12-08}
+- {id: what-to-expect-aba, topic: families, en: "What families can expect when ABA services start", ar: "ماذا تتوقّع الأسرة عند بدء خدمات ABA؟", status: scheduled, date: 2026-12-09}
+- {id: continuous-measurement, topic: rbt, en: "Measuring behavior: frequency, rate, duration, latency", ar: "قياس السلوك: التكرار والمعدّل والمدة وزمن الكمون", status: scheduled, date: 2026-12-10}
 - {id: seven-dimensions, topic: basics, en: "The 7 dimensions of ABA", ar: "الأبعاد السبعة لتحليل السلوك التطبيقي", status: planned}
 - {id: negative-reinforcement-vs-punishment, topic: basics, en: "Negative reinforcement is not punishment", ar: "التعزيز السلبي ليس عقاباً", status: planned}
 - {id: discontinuous-measurement, topic: rbt, en: "Interval recording and momentary time sampling", ar: "التسجيل بالفترات والعيّنات الزمنية اللحظية", status: planned}
