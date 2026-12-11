@@ -37,6 +37,7 @@ The rules every article on husseinhusseinmostafa.work follows, whether written b
 - A short "Key terms" section near the end linking to the glossary entries, e.g. `[Reinforcement](/glossary/#reinforcement)` (Arabic: `/ar/glossary/#reinforcement`).
 - Link 1–2 earlier articles from the library when relevant.
 - Do not add a "Sources" heading in the body; the layout renders `sources:` automatically.
+- Front matter `faq:` 3 short questions a real reader would type into Google or an AI assistant, each answered in 1–3 plain sentences that stand on their own (no "as mentioned above"). Answers must stay within what the article and its sources support. The layout shows them near the end and adds FAQ structured data, which helps AI search tools quote the site accurately. Do not add a FAQ heading in the body.
 
 ## SEO
 
@@ -60,6 +61,13 @@ takeaways:
   - "First key point."
   - "Second key point."
   - "Third key point."
+faq:
+  - q: "What is applied behavior analysis in simple terms?"
+    a: "A one-to-three sentence answer that makes sense on its own."
+  - q: "Second question?"
+    a: "Answer."
+  - q: "Third question?"
+    a: "Answer."
 sources:
   - title: "About Behavior Analysis"
     publisher: "Behavior Analyst Certification Board (BACB)"
@@ -95,3 +103,12 @@ Read the full article: {EN URL}
 ```
 
 Keep it under 1,000 characters. No medical claims, no emojis beyond one at most.
+
+## Lessons learned (read before writing; keep it short)
+
+Rules that came from Hussein's feedback or from problems in earlier weeks. Add a new dated line whenever Hussein asks for a change or a problem is likely to repeat; merge or delete lines that no longer apply. Keep the list under 25 lines.
+
+- 2026-12-03: LinkedIn posts are entirely in English and link only to the English article; the Arabic version is reached from the site's language switch.
+- 2026-12-03: No AI-assistance or "reviewed by" line on articles.
+- 2026-12-04: Arabic resources on the books page get an Arabic `title` and an English `subtitle`, so mixed-direction titles don't scramble.
+- 2026-12-11: On LinkedIn, attach the card image before typing the text; a link typed first turns into a preview and hides the media button.
