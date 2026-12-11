@@ -58,6 +58,7 @@ en:
   glossary_cta_text: "Common ABA terms with their Arabic equivalents."
   glossary_note: "Definitions are written in plain language based on standard ABA references, including Cooper, Heron & Heward (2020), Applied Behavior Analysis (3rd ed.), and BACB publications. Arabic terminology varies between countries; this list uses common usage."
   takeaways: Key takeaways
+  faq: Frequently asked questions
   sources: Sources
   more_in: "More in "
 
@@ -185,6 +186,7 @@ ar:
   glossary_cta_text: "أشهر مصطلحات ABA ومقابلها بالعربية."
   glossary_note: "التعريفات مكتوبة بلغة مبسّطة اعتماداً على المراجع الأساسية في المجال، ومنها كتاب Cooper وHeron وHeward (2020) «Applied Behavior Analysis» (الطبعة الثالثة)، ومنشورات BACB. تختلف المصطلحات العربية من بلد لآخر، وهذه القائمة تستخدم الأكثر شيوعاً."
   takeaways: أهم النقاط
+  faq: أسئلة شائعة
   sources: المصادر
   more_in: "المزيد في "
 
