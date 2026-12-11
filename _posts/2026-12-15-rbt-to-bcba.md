@@ -10,6 +10,13 @@ takeaways:
   - "RBT is a paraprofessional certification; BCaBA is undergraduate-level; BCBA is graduate-level and independent."
   - "From January 1, 2027, BCBA applicants need a master's degree, behavior-analytic content, supervised fieldwork, and a passing exam score."
   - "Fieldwork is 2,000 supervised hours or 1,500 concentrated hours, under a qualified BCBA."
+faq:
+  - q: "Do I have to be an RBT before becoming a BCBA?"
+    a: "No. The BACB's 2027 BCBA requirements list a graduate degree, behavior-analytic content, supervised fieldwork and an exam; RBT or BCaBA certification is not required. Many people work as RBTs while studying, but that is a personal route, not a rule."
+  - q: "What are the BCBA requirements from 2027?"
+    a: "From January 1, 2027, applicants need a master's degree or higher through one of two pathways (an accredited or recognized program, or a qualifying degree plus 315 hours of behavior-analytic coursework), supervised fieldwork, and a passing score on the BCBA exam."
+  - q: "How many fieldwork hours does a BCBA need?"
+    a: "Under the 2027 requirements, 2,000 hours of Supervised Fieldwork or 1,500 hours of Concentrated Supervised Fieldwork (the two can be combined), supervised by a qualified BCBA."
 sources:
   - title: "Registered Behavior Technician (RBT)"
     publisher: "Behavior Analyst Certification Board (BACB)"

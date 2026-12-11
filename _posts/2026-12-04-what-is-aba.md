@@ -10,6 +10,13 @@ takeaways:
   - "ABA applies the science of learning and behavior to behaviors that matter in everyday life."
   - "It focuses on observable behavior, measures it, and uses data to decide what to change."
   - "ABA is best known in autism services, but it is also used in education, health, workplaces and more."
+faq:
+  - q: "What is applied behavior analysis in simple terms?"
+    a: "ABA applies the science of learning and behavior to real problems that matter to people. It focuses on behavior that can be observed and measured, and uses data to decide whether a plan is working."
+  - q: "Is ABA only used for autism?"
+    a: "No. Most people meet ABA through autism services, but the BACB also lists areas such as education, behavioral pediatrics, gerontology, brain injury rehabilitation, organizational behavior management, health and fitness, and substance use."
+  - q: "Is ABA a cure?"
+    a: "No. Reliable sources do not describe ABA as a cure. Plans are individualized, results vary from person to person, and decisions about services should be made with a qualified professional such as a BCBA."
 sources:
   - title: "About Behavior Analysis"
     publisher: "Behavior Analyst Certification Board (BACB)"

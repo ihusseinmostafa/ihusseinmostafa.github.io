@@ -10,6 +10,13 @@ takeaways:
   - "ABA line graphs show behavior (y-axis) over time (x-axis), with phase lines marking changes in conditions."
   - "Visual analysis looks at level, trend and variability within each phase, then compares phases."
   - "A stable baseline makes comparisons clearer, and more variable data are harder to agree on."
+faq:
+  - q: "What do the axes on an ABA graph show?"
+    a: "The horizontal x-axis shows time, usually sessions or days. The vertical y-axis shows the measure of behavior, such as frequency, rate, duration or percentage of intervals, so read its label first."
+  - q: "What do you look for when reading an ABA graph?"
+    a: "Start with level (how high the data are), trend (the direction they move) and variability (how much they bounce) within each phase, then compare phases. Researchers also look at immediacy, overlap and consistency."
+  - q: "Why does baseline matter in an ABA graph?"
+    a: "Baseline is the comparison point before intervention. Standards call for at least three baseline data points, with five preferred by one set of standards, and stable data, so that a change after the phase line can be interpreted."
 sources:
   - title: "RBT Test Content Outline (3rd ed.)"
     publisher: "Behavior Analyst Certification Board (BACB)"

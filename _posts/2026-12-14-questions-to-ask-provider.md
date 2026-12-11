@@ -10,6 +10,13 @@ takeaways:
   - "Families can check a practitioner's BACB certification, and in many states their license, for free online."
   - "Good questions cover goals, how progress is measured, family involvement, and how the child's comfort is protected."
   - "Organizations matter too: supervision, staffing and quality checks shape the care a child receives."
+faq:
+  - q: "What questions should I ask an ABA provider?"
+    a: "Useful questions cover who will design and deliver the program and whether they are certified, how goals are chosen and progress is measured, how your child's comfort and preferences are respected, and how the organization supervises and trains its staff."
+  - q: "How do I check whether an ABA provider is certified?"
+    a: "The BACB Certificant Registry shows a practitioner's certification status and any reportable disciplinary actions, and the BACB says it is updated daily. Many, but not all, U.S. states also require behavior analysts to be licensed."
+  - q: "Where can I report a concern about an ABA provider?"
+    a: "The BACB suggests talking with the person first, then with someone at their company. A continuing concern about a certificant can be reported to the BACB, which certifies individuals, not companies."
 sources:
   - title: "Consumer Resources"
     publisher: "Behavior Analyst Certification Board (BACB)"

@@ -10,6 +10,13 @@ takeaways:
   - "Reinforcement is any consequence that makes a behavior more likely to happen again."
   - "Positive means something is added; negative means something is removed. Both increase behavior."
   - "Reinforcement is defined by its effect on behavior, not by whether something seems pleasant."
+faq:
+  - q: "What is reinforcement in ABA?"
+    a: "Reinforcement is a consequence that makes a behavior more likely to happen again. It is defined by its effect: if the behavior does not increase, it was not reinforcement for that person in that situation."
+  - q: "What is the difference between positive and negative reinforcement?"
+    a: "Positive reinforcement adds something after a behavior; negative reinforcement removes or avoids something. Both increase the behavior. \"Positive\" and \"negative\" describe adding or removing, not good or bad."
+  - q: "Is praise always a reinforcer?"
+    a: "No. Praise, toys or snacks count as reinforcers only if the behavior they follow actually increases. What works for one person may not work for another."
 sources:
   - title: "About Behavior Analysis"
     publisher: "Behavior Analyst Certification Board (BACB)"

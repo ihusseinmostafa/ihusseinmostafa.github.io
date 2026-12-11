@@ -10,6 +10,13 @@ takeaways:
   - "In 1968, Baer, Wolf and Risley described seven dimensions that applied behavior analysis should have."
   - "They are: applied, behavioral, analytic, technological, conceptually systematic, effective, and generality."
   - "The dimensions are still used today to describe what ABA is, though some researchers debate how strictly to apply them."
+faq:
+  - q: "What are the 7 dimensions of ABA?"
+    a: "Applied, behavioral, analytic, technological, conceptually systematic, effective, and generality. Donald Baer, Montrose Wolf and Todd Risley described them in 1968."
+  - q: "Why are the seven dimensions of ABA important?"
+    a: "They describe what good applied behavior analysis aims for, and textbooks still use them to define the field. In a review of 12 behavior analysis textbooks, 11 cited the 1968 article and 9 described the seven dimensions."
+  - q: "Does every ABA study have to meet all seven dimensions equally?"
+    a: "Not necessarily. Critchfield and Reed (2017) argue that treating the dimensions as a strict checklist can narrow which important problems get studied, and that one study may reasonably emphasize some dimensions more than others."
 sources:
   - title: "Some current dimensions of applied behavior analysis (Baer, Wolf & Risley)"
     publisher: "Journal of Applied Behavior Analysis, via PubMed Central"

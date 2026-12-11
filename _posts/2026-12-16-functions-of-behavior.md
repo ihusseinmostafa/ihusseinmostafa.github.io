@@ -10,6 +10,13 @@ takeaways:
   - "Behavior analysts ask what a behavior achieves for the person: its function, not just its form."
   - "The four common functions are attention, access to tangibles, escape, and automatic reinforcement."
   - "The same behavior can serve different functions for different people, and sometimes more than one."
+faq:
+  - q: "What are the four functions of behavior?"
+    a: "Attention, access to tangibles (items or activities), escape or avoidance of something unpleasant, and automatic reinforcement, where the behavior produces its own consequence."
+  - q: "Can the same behavior have different functions?"
+    a: "Yes. Two people can do the same thing for different reasons, and one behavior can be maintained by more than one function over time. That is why teams assess function instead of assuming it."
+  - q: "How do behavior analysts identify the function of a behavior?"
+    a: "A key method is functional analysis, in which qualified professionals carefully arrange conditions to test each possible function, such as attention, demand and alone conditions, compared with a play condition. RBTs may take part in parts of it under supervision."
 sources:
   - title: "The functions of self-injurious behavior: An experimental-epidemiological analysis (Iwata et al.)"
     publisher: "Journal of Applied Behavior Analysis, via PubMed Central"

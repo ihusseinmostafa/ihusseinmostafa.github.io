@@ -10,6 +10,13 @@ takeaways:
   - "An RBT is a paraprofessional who helps deliver ABA services under close supervision."
   - "Typical tasks include collecting data, running teaching programs, and writing session notes."
   - "RBTs do not design treatment plans; a qualified supervisor is responsible for their work."
+faq:
+  - q: "What is a Registered Behavior Technician (RBT)?"
+    a: "An RBT holds a paraprofessional certification from the BACB. RBTs help deliver behavior-analytic services under the direction and close supervision of an RBT Supervisor and/or RBT Requirements Coordinator, who is responsible for their work."
+  - q: "What does an RBT do in a typical session?"
+    a: "An RBT carries out the plan a supervisor wrote, for example running teaching procedures, collecting data, conducting preference assessments, and writing objective session notes. RBTs do not design assessments or treatment plans on their own."
+  - q: "How much supervision does an RBT need?"
+    a: "According to the RBT Handbook, RBTs must be supervised for at least 5% of their service hours each calendar month, with at least two real-time contacts per month; in at least one, the supervisor observes the RBT working with a client."
 sources:
   - title: "Registered Behavior Technician (RBT)"
     publisher: "Behavior Analyst Certification Board (BACB)"

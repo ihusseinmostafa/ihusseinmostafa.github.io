@@ -10,6 +10,13 @@ takeaways:
   - "Continuous measurement records every instance of a behavior during an observation."
   - "Frequency counts how often; rate divides that count by time; duration and latency measure time."
   - "The right measure depends on which dimension of the behavior matters most for the goal."
+faq:
+  - q: "What is continuous measurement in ABA?"
+    a: "Continuous measurement means recording every instance of a behavior during an observation period, rather than samples. Common measures are frequency, rate, duration and latency."
+  - q: "What is the difference between frequency and rate?"
+    a: "Frequency is the number of times a behavior happens. Rate divides that count by time, for example 12 responses in 30 minutes is 0.4 per minute, which makes sessions of different lengths comparable."
+  - q: "What is latency in ABA?"
+    a: "Latency is the time between a cue, such as an instruction, and the start of the behavior, usually measured in seconds. It answers the question: how quickly does the response begin?"
 sources:
   - title: "RBT Test Content Outline (3rd ed.)"
     publisher: "Behavior Analyst Certification Board (BACB)"

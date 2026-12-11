@@ -10,6 +10,13 @@ takeaways:
   - "ABA teams often include a BCBA who designs the plan and RBTs who carry it out under supervision."
   - "Families can check any practitioner's BACB certification in the public Certificant Registry."
   - "Expect individualized goals, regular data, and graphs; it is fine to ask for plain-language explanations."
+faq:
+  - q: "Who is usually on an ABA team?"
+    a: "Commonly, a BCBA (or a BCaBA working under a BCBA) assesses, designs the plan and supervises, while one or more RBTs or behavior technicians spend the most time with the learner and carry out the plan. Every organization is structured a little differently."
+  - q: "How can I check an ABA provider's credentials?"
+    a: "Search the BACB Certificant Registry, a public online search that shows a practitioner's certification status and any reportable disciplinary actions. Also check whether your state requires behavior analysts to be licensed."
+  - q: "What should I do if something about ABA services doesn't feel right?"
+    a: "The BACB suggests talking with the practitioner first, then with someone at their company, such as a supervisor. If the issue continues, you can submit a report to the BACB, which reviews alleged violations of its ethics codes."
 sources:
   - title: "Consumer Resources"
     publisher: "Behavior Analyst Certification Board (BACB)"

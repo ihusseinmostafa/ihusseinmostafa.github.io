@@ -10,6 +10,13 @@ takeaways:
   - "Discontinuous measurement records samples of behavior in intervals instead of every instance."
   - "Partial-interval recording tends to overestimate behavior; whole-interval recording tends to underestimate it."
   - "Momentary time sampling errs in both directions, and all three get less accurate with longer intervals."
+faq:
+  - q: "What is discontinuous measurement in ABA?"
+    a: "Discontinuous measurement records samples of behavior instead of every instance. The observation is split into short, equal intervals, each scored yes or no, and the result is an estimate, usually reported as a percentage of intervals."
+  - q: "What is the difference between partial-interval and whole-interval recording?"
+    a: "Partial-interval recording scores an interval if the behavior happens at any point in it, and tends to overestimate behavior. Whole-interval recording scores it only if the behavior lasts the entire interval, and tends to underestimate."
+  - q: "Is momentary time sampling accurate?"
+    a: "Momentary time sampling scores only whether the behavior is happening at the end of each interval, so its errors can go in both directions. As with the other methods, shorter intervals give more accurate estimates."
 sources:
   - title: "RBT Test Content Outline (3rd ed.)"
     publisher: "Behavior Analyst Certification Board (BACB)"

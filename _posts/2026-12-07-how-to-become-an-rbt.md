@@ -10,6 +10,13 @@ takeaways:
   - "You need to be 18+, have a high school education, and pass background and abuse registry checks."
   - "Next come the 40-hour training, an initial competency assessment, and a BACB application."
   - "After approval you take an 85-question exam; certification then requires ongoing supervision."
+faq:
+  - q: "What are the requirements to become an RBT?"
+    a: "Under the BACB's RBT Handbook, you must be at least 18, have at least a high school education or the equivalent, pass criminal background and abuse registry checks, complete the 40-hour training, pass the initial competency assessment, apply through the BACB, and pass the RBT exam."
+  - q: "How long is the RBT exam?"
+    a: "The RBT exam has 85 multiple-choice questions (75 scored and 10 unscored) and lasts 90 minutes. It covers six areas, and behavior acquisition is the largest, at about 25%."
+  - q: "Can I do the 40-hour RBT training online?"
+    a: "Yes. The BACB allows the 40-hour training in person and/or online, completed in 5 to 180 days, as long as it includes active practice and is overseen by a qualified BCaBA, BCBA or BCBA-D. The BACB does not offer the training itself."
 sources:
   - title: "Registered Behavior Technician (RBT)"
     publisher: "Behavior Analyst Certification Board (BACB)"

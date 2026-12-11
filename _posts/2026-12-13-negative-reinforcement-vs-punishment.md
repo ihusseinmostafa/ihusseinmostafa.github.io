@@ -10,6 +10,13 @@ takeaways:
   - "Negative reinforcement increases behavior; punishment decreases behavior."
   - "In behavior analysis, \"negative\" means something is removed, not that something bad is done."
   - "To tell them apart, ask one question: did the behavior become more likely, or less likely?"
+faq:
+  - q: "Is negative reinforcement the same as punishment?"
+    a: "No. Negative reinforcement makes a behavior more likely by removing or avoiding something, while punishment makes a behavior less likely. \"Negative\" means something is removed, not that something harsh happens."
+  - q: "How can I tell reinforcement from punishment?"
+    a: "Ask whether the behavior happens more often or less often after the consequence. If more, it was reinforcement; if less, it was punishment. Then ask whether something was added or removed."
+  - q: "What is an everyday example of negative reinforcement?"
+    a: "Buckling a seatbelt stops the car's beeping, so buckling up becomes more likely next time. Something unpleasant is removed, and the behavior increases."
 sources:
   - title: "On the Distinction Between Positive and Negative Reinforcement (Iwata)"
     publisher: "The Behavior Analyst, via PubMed Central"
