@@ -198,3 +198,117 @@
   def_en: "The time between the end of one response and the start of the next one."
   def_ar: "الوقت بين نهاية استجابة وبداية الاستجابة التالية."
   post: continuous-measurement
+- id: seven-dimensions
+  en: Seven dimensions of ABA
+  ar: الأبعاد السبعة لتحليل السلوك التطبيقي
+  def_en: "Seven qualities described by Baer, Wolf and Risley (1968) that applied behavior analysis should have: applied, behavioral, analytic, technological, conceptually systematic, effective, and generality."
+  def_ar: "سبع صفات وصفها باير وولف وريزلي (1968) ينبغي أن يتّصف بها تحليل السلوك التطبيقي: تطبيقي، وسلوكي، وتحليلي، وتقني، ومنهجي مفاهيمياً، وفعّال، وقابل للتعميم."
+  post: seven-dimensions
+- id: technological
+  en: Technological (dimension)
+  ar: البُعد التقني
+  def_en: "Procedures are described clearly and completely enough that another trained person could carry them out the same way."
+  def_ar: "وصف الإجراءات بوضوح واكتمال يسمح لشخص آخر مدرَّب بتنفيذها بالطريقة نفسها."
+  post: seven-dimensions
+- id: generality-dimension
+  en: Generality (dimension)
+  ar: قابلية التعميم (بُعد)
+  def_en: "A behavior change that lasts over time, appears in other settings, or spreads to related behaviors."
+  def_ar: "تغيير في السلوك يستمر مع الوقت، أو يظهر في بيئات أخرى، أو يمتد إلى سلوكيات قريبة."
+  post: seven-dimensions
+- id: discontinuous-measurement
+  en: Discontinuous measurement
+  ar: القياس المتقطّع
+  def_en: "Recording samples of behavior during intervals instead of every instance, which produces an estimate of the behavior."
+  def_ar: "تسجيل عيّنات من السلوك خلال فترات بدلاً من كل مرة يحدث فيها، وينتج عنه تقدير للسلوك."
+  post: discontinuous-measurement
+- id: partial-interval-recording
+  en: Partial-interval recording
+  ar: التسجيل بالفترات الجزئية
+  def_en: "An interval is scored if the behavior happens at any point during it; this method tends to overestimate behavior."
+  def_ar: "تُسجَّل الفترة إذا حدث السلوك في أي لحظة منها؛ وتميل هذه الطريقة إلى المبالغة في تقدير السلوك."
+  post: discontinuous-measurement
+- id: whole-interval-recording
+  en: Whole-interval recording
+  ar: التسجيل بالفترات الكاملة
+  def_en: "An interval is scored only if the behavior happens throughout the entire interval; this method tends to underestimate behavior."
+  def_ar: "تُسجَّل الفترة فقط إذا استمر السلوك طوالها؛ وتميل هذه الطريقة إلى التقليل من تقدير السلوك."
+  post: discontinuous-measurement
+- id: momentary-time-sampling
+  en: Momentary time sampling (MTS)
+  ar: العيّنات الزمنية اللحظية
+  def_en: "An interval is scored only if the behavior is happening at the moment the interval ends."
+  def_ar: "تُسجَّل الفترة فقط إذا كان السلوك يحدث في لحظة انتهائها."
+  post: discontinuous-measurement
+- id: positive-punishment
+  en: Positive punishment
+  ar: العقاب الإيجابي
+  def_en: "Adding something after a behavior that makes the behavior less likely to happen again."
+  def_ar: "إضافة شيء بعد السلوك تجعل السلوك أقل احتمالاً للتكرار."
+  post: negative-reinforcement-vs-punishment
+- id: negative-punishment
+  en: Negative punishment
+  ar: العقاب السلبي
+  def_en: "Removing something after a behavior that makes the behavior less likely to happen again."
+  def_ar: "إزالة شيء بعد السلوك تجعل السلوك أقل احتمالاً للتكرار."
+  post: negative-reinforcement-vs-punishment
+- id: escape-avoidance
+  en: Escape and avoidance
+  ar: الهروب والتجنّب
+  def_en: "Escape is behavior that ends something unpleasant; avoidance is behavior that prevents it. Both are forms of negative reinforcement."
+  def_ar: "الهروب سلوك ينهي شيئاً مزعجاً، والتجنّب سلوك يمنع حدوثه. وكلاهما من أشكال التعزيز السلبي."
+  post: negative-reinforcement-vs-punishment
+- id: assent
+  en: Assent
+  ar: الموافقة (Assent)
+  def_en: "A person's willingness to take part, shown through words or behavior, which compassionate services watch for and respect."
+  def_ar: "رغبة الشخص في المشاركة، كما تظهر في كلامه أو سلوكه، وتراقبها الخدمات الرحيمة وتحترمها."
+  post: questions-to-ask-provider
+- id: bcaba
+  en: Board Certified Assistant Behavior Analyst (BCaBA)
+  ar: محلّل السلوك المساعد المعتمد
+  def_en: "An undergraduate-level BACB certification; BCaBAs provide services only under the supervision of a BCBA."
+  def_ar: "شهادة من مجلس BACB على مستوى البكالوريوس؛ لا يقدّم حاملها الخدمات إلا تحت إشراف BCBA."
+  post: rbt-to-bcba
+- id: supervised-fieldwork
+  en: Supervised fieldwork
+  ar: التدريب الميداني تحت الإشراف
+  def_en: "Practical experience in applied behavior analysis, completed under a qualified BCBA supervisor, required for BCBA certification."
+  def_ar: "خبرة عملية في تحليل السلوك التطبيقي تحت إشراف BCBA مؤهَّل، وهي شرط للحصول على شهادة BCBA."
+  post: rbt-to-bcba
+- id: ceu
+  en: Continuing education units (CEUs)
+  ar: وحدات التعليم المستمر
+  def_en: "Credits that certified behavior analysts earn through approved learning activities to keep their certification."
+  def_ar: "وحدات يجمعها محللو السلوك المعتمدون من خلال أنشطة تعليمية معتمدة للحفاظ على شهاداتهم."
+  post: rbt-to-bcba
+- id: functionally-equivalent
+  en: Functionally equivalent behavior
+  ar: السلوك المكافئ وظيفياً
+  def_en: "A more appropriate behavior that achieves the same outcome for the person as the behavior it replaces."
+  def_ar: "سلوك أنسب يحقّق للشخص النتيجة نفسها التي كان يحقّقها السلوك الذي يحلّ محلّه."
+  post: functions-of-behavior
+- id: line-graph
+  en: Line graph
+  ar: الرسم البياني الخطّي
+  def_en: "The most common ABA graph: behavior on the vertical axis, time on the horizontal axis, with data points connected by lines."
+  def_ar: "أشهر رسم بياني في ABA: السلوك على المحور الرأسي والزمن على المحور الأفقي، مع نقاط بيانات تصلها خطوط."
+  post: reading-aba-graphs
+- id: phase-change-line
+  en: Phase change line
+  ar: خط تغيير المرحلة
+  def_en: "A vertical line on a graph that marks when conditions changed, for example from baseline to intervention."
+  def_ar: "خط رأسي على الرسم البياني يحدّد متى تغيّرت الظروف، مثلاً من خط الأساس إلى التدخّل."
+  post: reading-aba-graphs
+- id: visual-analysis
+  en: Visual analysis
+  ar: التحليل البصري
+  def_en: "Interpreting graphed data by carefully looking at level, trend, variability and other features within and across phases."
+  def_ar: "تفسير البيانات المرسومة بالنظر المتأنّي في المستوى والاتجاه والتباين وغيرها داخل المراحل وبينها."
+  post: reading-aba-graphs
+- id: level-trend-variability
+  en: Level, trend and variability
+  ar: المستوى والاتجاه والتباين
+  def_en: "Level is how high the data sit, trend is the direction they move, and variability is how much they bounce around."
+  def_ar: "المستوى هو ارتفاع البيانات، والاتجاه هو الجهة التي تتحرّك نحوها، والتباين هو مدى تذبذبها."
+  post: reading-aba-graphs
