@@ -1,0 +1,23 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# ABA Notes by Hussein Mostafa
+
+> Bilingual (English and Arabic) educational notes on Applied Behavior Analysis (ABA) by Hussein Mostafa, a student completing Registered Behavior Technician (RBT) training in Atlanta, Georgia. He is not yet a certified practitioner. Content is educational only and is not clinical advice. Every article lists its sources, mostly the BACB, peer-reviewed journals and U.S. government health sites.
+
+Each article is written in English at {{ site.url }}/blog/SLUG/ and has an Arabic version at {{ site.url }}/ar/blog/SLUG/.
+
+## Start here
+- [Library: articles by topic]({{ site.url }}/library/): ABA basics, RBT study notes, information for families, and careers in ABA.
+- [ABA glossary, English and Arabic]({{ site.url }}/glossary/): plain-language definitions of common ABA terms with their Arabic equivalents.
+- [Free books and guides]({{ site.url }}/books/): free, legal books, official BACB guides and classic papers, with short summaries.
+- [About the author]({{ site.url }}/about/)
+{% for tp in site.data.library %}{% assign items = site.posts | where: "lang", "en" | where: "topic", tp.slug %}{% if items.size > 0 %}
+## {{ tp.en.name }}
+{% for p in items %}- [{{ p.title }}]({{ site.url }}{{ p.url }}): {{ p.description }}
+{% endfor %}{% endif %}{% endfor %}
+## In Arabic
+- [المكتبة (Library)]({{ site.url }}/ar/library/)
+- [قاموس مصطلحات ABA (Glossary)]({{ site.url }}/ar/glossary/)
+- [كتب وأدلة مجانية (Books)]({{ site.url }}/ar/books/)
