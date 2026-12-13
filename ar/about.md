@@ -7,6 +7,7 @@ description: "عن حسين مصطفى: من تدريب التربية البد�
 permalink: /ar/about/
 alt: /about/
 photo: true
+show_journey: true
 ---
 
 ## أهلاً، أنا حسين

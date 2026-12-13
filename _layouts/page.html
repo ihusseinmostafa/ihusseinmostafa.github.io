@@ -17,4 +17,8 @@ layout: default
 <div class="wrap narrow prose">
 {{ content }}
 </div>
+{%- if page.show_journey %}
+{% include journey.html %}
+{% include bring.html %}
+{%- endif %}
 {% include contact-band.html %}

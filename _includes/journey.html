@@ -1,0 +1,22 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign lang = page.lang -%}
+<section class="journey" id="journey">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">{{ t.journey_eyebrow }}</p>
+      <h2>{{ t.journey_title }}</h2>
+      <p class="sub">{{ t.journey_sub }}</p>
+    </div>
+    <ol class="timeline">
+      {%- for step in site.data.journey %}
+      {%- assign s = step[lang] %}
+      <li class="step step-{{ step.status }} reveal">
+        <span class="step-dot" aria-hidden="true"></span>
+        <span class="step-status">{{ t.status[step.status] }}</span>
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.text }}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>

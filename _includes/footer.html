@@ -1,17 +1,20 @@
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <a class="brand" href="{{ t.home_url | relative_url }}">
+      <a class="brand" href="{{ t.home_url | relative_url }}" aria-label="{{ t.brand }}">
         <img class="brand-photo" src="{{ '/assets/img/hussein.jpg' | relative_url }}" alt="" width="36" height="36" loading="lazy">
-        <span class="brand-name">{{ t.name }}</span>
+        <span class="brand-name" lang="en" dir="ltr"><span class="brand-a">{{ t.brand_a }}</span> <span class="brand-b">{{ t.brand_b }}</span></span>
       </a>
       <p class="footer-tagline">{{ t.footer_tagline }}</p>
     </div>
     <div class="footer-col">
       <h2>{{ t.footer_explore }}</h2>
       <a href="{{ t.home_url | relative_url }}">{{ t.nav_home }}</a>
-      <a href="{{ t.about_url | relative_url }}">{{ t.nav_about }}</a>
+      <a href="{{ t.library_url | relative_url }}">{{ t.nav_library }}</a>
       <a href="{{ t.blog_url | relative_url }}">{{ t.nav_blog }}</a>
+      <a href="{{ t.glossary_url | relative_url }}">{{ t.glossary_cta_title }}</a>
+      <a href="{{ t.books_url | relative_url }}">{{ t.nav_books }}</a>
+      <a href="{{ t.about_url | relative_url }}">{{ t.nav_about }}</a>
       <a href="{{ alt_url | relative_url }}" lang="{{ t.other_lang }}">{{ t.other_lang_name }}</a>
     </div>
     <div class="footer-col">
@@ -23,6 +26,6 @@
   </div>
   <div class="wrap footer-bottom">
     <p class="disclaimer">{{ t.disclaimer }}</p>
-    <p>© <span data-year>{{ site.time | date: "%Y" }}</span> {{ t.name }}. {{ t.rights }}</p>
+    <p>© <span data-year>{{ site.time | date: "%Y" }}</span> <span lang="en" dir="ltr">{{ t.brand }}</span>. {{ t.rights }}</p>
   </div>
 </footer>

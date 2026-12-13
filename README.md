@@ -1,6 +1,6 @@
 # husseinhusseinmostafa.work
 
-Personal site and bilingual (English / Arabic) blog of Hussein Mostafa, documenting a path into Applied Behavior Analysis.
+Hussein Mostafa ABA Notes: a bilingual (English / Arabic) resource site on Applied Behavior Analysis for RBTs and families, written by Hussein Mostafa.
 
 - Built with Jekyll and served by GitHub Pages. No build step needed: pushing to `main` publishes.
 - English pages live at the root and English posts in `_posts/`. Arabic pages live in `ar/` and Arabic posts in `ar/_posts/`.

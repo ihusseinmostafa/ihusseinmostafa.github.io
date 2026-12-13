@@ -2,9 +2,9 @@
 layout: null
 permalink: /llms.txt
 ---
-# ABA Notes by Hussein Mostafa
+# Hussein Mostafa ABA Notes
 
-> Bilingual (English and Arabic) educational notes on Applied Behavior Analysis (ABA) by Hussein Mostafa, a student completing Registered Behavior Technician (RBT) training in Atlanta, Georgia. He is not yet a certified practitioner. Content is educational only and is not clinical advice. Every article lists its sources, mostly the BACB, peer-reviewed journals and U.S. government health sites.
+> Bilingual (English and Arabic) educational notes on Applied Behavior Analysis (ABA) for RBTs and families, by Hussein Mostafa, a student completing Registered Behavior Technician (RBT) training in Atlanta, Georgia. He is not yet a certified practitioner. Content is educational only and is not clinical advice. Every article lists its sources, mostly the BACB, peer-reviewed journals and U.S. government health sites.
 
 Each article is written in English at {{ site.url }}/blog/SLUG/ and has an Arabic version at {{ site.url }}/ar/blog/SLUG/.
 

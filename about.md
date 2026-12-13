@@ -7,6 +7,7 @@ description: "About Hussein Mostafa: from coaching physical education and gymnas
 permalink: /about/
 alt: /ar/about/
 photo: true
+show_journey: true
 ---
 
 ## Hi, I'm Hussein

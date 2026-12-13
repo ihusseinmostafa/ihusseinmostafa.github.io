@@ -1,0 +1,24 @@
+# Stock photos used on the home page. All are free under the Unsplash License
+# (https://unsplash.com/license): free to use, no permission needed. Credit is
+# shown anyway, as Unsplash asks. These are stock photos, never real clients.
+hero:
+  src: "https://images.unsplash.com/photo-1771765767087-ce71e4a7916a?auto=format&fit=crop&w=900&h=1100&q=75"
+  page: "https://unsplash.com/photos/teacher-showing-a-child-numbers-with-her-fingers-eJVnBi25Xms"
+  author: Ahmadreza Rezaie
+  author_url: "https://unsplash.com/@ahmdrzarzai"
+  en: "A teacher shows a young child numbers with her fingers during a one-to-one lesson"
+  ar: "معلّمة تُري طفلاً صغيراً الأرقام بأصابعها في درس فردي"
+rbt:
+  src: "https://images.unsplash.com/photo-1589206946274-929e4da3996b?auto=format&fit=crop&w=900&h=560&q=75"
+  page: "https://unsplash.com/photos/teacher-and-student-in-classroom-6c86TCPmNRQ"
+  author: Ronald Felton
+  author_url: "https://unsplash.com/@ronfel"
+  en: "A teacher and a student work through a colorful workbook together"
+  ar: "معلّم وطالب يعملان معاً على كرّاسة ملوّنة"
+family:
+  src: "https://images.unsplash.com/photo-1758687126676-ad9f9ada0d19?auto=format&fit=crop&w=900&h=560&q=75"
+  page: "https://unsplash.com/photos/father-and-son-drawing-together-at-a-table-RO5MpEcLPow"
+  author: Vitaly Gariev
+  author_url: "https://unsplash.com/@silverkblack"
+  en: "A father and his young son drawing together at a table at home"
+  ar: "أب وابنه الصغير يرسمان معاً على طاولة في البيت"
