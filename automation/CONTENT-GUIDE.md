@@ -112,3 +112,5 @@ Rules that came from Hussein's feedback or from problems in earlier weeks. Add a
 - 2026-12-03: No AI-assistance or "reviewed by" line on articles.
 - 2026-12-04: Arabic resources on the books page get an Arabic `title` and an English `subtitle`, so mixed-direction titles don't scramble.
 - 2026-12-11: On LinkedIn, attach the card image before typing the text; a link typed first turns into a preview and hides the media button.
+- 2026-12-17: Cite papers by their PMC link (pmc.ncbi.nlm.nih.gov), not pubmed.ncbi.nlm.nih.gov: PubMed pages return HTTP 203 (a bot check) to curl and fail the 200 check. If a paper has no PMC copy, use another source.
+- 2026-12-17: If a GitHub upload commit hangs or the page errors, run `git fetch` and check origin/main before retrying; a slow commit can still land, and a retry then makes a duplicate commit.
