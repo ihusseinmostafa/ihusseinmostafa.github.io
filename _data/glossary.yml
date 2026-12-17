@@ -45,6 +45,7 @@
   ar: الإطفاء
   def_en: "No longer reinforcing a behavior that used to be reinforced, so that the behavior gradually decreases."
   def_ar: "التوقّف عن تعزيز سلوك كان يُعزَّز من قبل، فيقلّ السلوك تدريجياً."
+  post: extinction-burst
 - id: prompt
   en: Prompt
   ar: التلقين
@@ -75,11 +76,13 @@
   ar: التدريب بالمحاولات المنفصلة
   def_en: "A structured teaching method that breaks skills into short trials, each with a clear instruction, a response, and a consequence."
   def_ar: "طريقة تعليم منظّمة تقسّم المهارة إلى محاولات قصيرة، لكلٍّ منها تعليمة واضحة واستجابة ونتيجة."
+  post: discrete-trial-training
 - id: natural-environment-teaching
   en: Natural Environment Teaching (NET)
   ar: التعليم في البيئة الطبيعية
   def_en: "Teaching skills during everyday activities and play, using the learner's own interests."
   def_ar: "تعليم المهارات أثناء الأنشطة اليومية واللعب، اعتماداً على اهتمامات المتعلّم نفسه."
+  post: natural-environment-teaching
 - id: registered-behavior-technician
   en: Registered Behavior Technician (RBT)
   ar: فني السلوك المسجَّل
@@ -312,3 +315,111 @@
   def_en: "Level is how high the data sit, trend is the direction they move, and variability is how much they bounce around."
   def_ar: "المستوى هو ارتفاع البيانات، والاتجاه هو الجهة التي تتحرّك نحوها، والتباين هو مدى تذبذبها."
   post: reading-aba-graphs
+- id: extinction-burst
+  en: Extinction burst
+  ar: انفجار الإطفاء
+  def_en: "A temporary increase in a behavior right after it stops producing the reinforcement that used to maintain it."
+  def_ar: "زيادة مؤقتة في السلوك مباشرةً بعد أن يتوقّف عن جلب التعزيز الذي كان يحافظ عليه."
+  post: extinction-burst
+- id: resurgence
+  en: Resurgence
+  ar: عودة السلوك
+  def_en: "The return of a behavior that had decreased; the BACB lists it among the secondary effects of extinction that RBTs should recognize."
+  def_ar: "عودة سلوك كان قد تناقص؛ ويذكره مجلس BACB ضمن الآثار الثانوية للإطفاء التي ينبغي أن يتعرّف عليها فنيو السلوك."
+  post: extinction-burst
+- id: preference-assessment
+  en: Preference assessment
+  ar: تقييم التفضيلات
+  def_en: "A structured procedure for finding which items or activities a learner tends to choose, used to predict which may work as reinforcers."
+  def_ar: "إجراء منظّم لمعرفة الأشياء أو الأنشطة التي يميل المتعلّم إلى اختيارها، ويُستخدم للتنبّؤ بما قد يعمل كمعزّز."
+  post: preference-assessments
+- id: paired-stimulus
+  en: Paired-stimulus assessment
+  ar: تقييم الأزواج
+  def_en: "A preference assessment in which items are offered two at a time and the learner chooses one."
+  def_ar: "تقييم تفضيلات تُعرض فيه الأشياء اثنين اثنين ويختار المتعلّم واحداً منها."
+  post: preference-assessments
+- id: mswo
+  en: Multiple-stimulus without replacement (MSWO)
+  ar: المثيرات المتعددة دون إرجاع (MSWO)
+  def_en: "A preference assessment in which several items are offered together and each chosen item is removed from the following rounds."
+  def_ar: "تقييم تفضيلات تُعرض فيه عدة أشياء معاً، ويُزال كل شيء مختار من الجولات التالية."
+  post: preference-assessments
+- id: free-operant-assessment
+  en: Free-operant preference assessment
+  ar: تقييم التفضيلات بالوصول الحر
+  def_en: "A preference assessment in which the learner can freely engage with available items and the time spent with each is measured."
+  def_ar: "تقييم تفضيلات ينشغل فيه المتعلّم بحرية بالأشياء المتاحة، ويُقاس الوقت الذي يقضيه مع كل منها."
+  post: preference-assessments
+- id: caregiver-training
+  en: Caregiver training
+  ar: تدريب مقدّمي الرعاية
+  def_en: "Sessions in which parents or other caregivers learn and practice strategies from the ABA team so they can use them in daily life."
+  def_ar: "جلسات يتعلّم فيها الآباء أو مقدّمو الرعاية استراتيجيات من فريق ABA ويتدرّبون عليها لاستخدامها في الحياة اليومية."
+  post: caregiver-involvement
+- id: parent-mediated-intervention
+  en: Parent-mediated intervention
+  ar: التدخّل عبر الوالدين
+  def_en: "An approach in which parents learn techniques from professionals and use them with their own child."
+  def_ar: "أسلوب يتعلّم فيه الآباء أساليب من المختصين ويستخدمونها مع طفلهم."
+  post: caregiver-involvement
+- id: stakeholder
+  en: Stakeholder
+  ar: الطرف المعني
+  def_en: "In the BACB Ethics Code, a person other than the client who is affected by and invested in the services, such as a parent or caregiver."
+  def_ar: "في مدوّنة أخلاقيات BACB: شخص غير العميل يتأثّر بالخدمات ويهتمّ بها، مثل أحد الوالدين أو مقدّم الرعاية."
+  post: caregiver-involvement
+- id: operational-definition
+  en: Operational definition
+  ar: التعريف الإجرائي
+  def_en: "A clear, specific description of a behavior that is observable, measurable and actively stated, so different observers can agree on whether it occurred."
+  def_ar: "وصف واضح ومحدّد للسلوك قابل للملاحظة والقياس ومصاغ بصيغة الفعل، بحيث يتّفق ملاحظون مختلفون على حدوثه أو عدمه."
+  post: operational-definitions
+- id: target-behavior
+  en: Target behavior
+  ar: السلوك المستهدف
+  def_en: "The specific behavior chosen to be measured and changed."
+  def_ar: "السلوك المحدّد الذي يُختار لقياسه وتغييره."
+  post: operational-definitions
+- id: procedural-fidelity
+  en: Procedural fidelity
+  ar: دقة التنفيذ الإجرائي
+  def_en: "The extent to which a procedure or intervention is carried out as written."
+  def_ar: "مدى تنفيذ الإجراء أو التدخّل كما هو مكتوب."
+  post: operational-definitions
+- id: discriminative-stimulus
+  en: Discriminative stimulus (SD)
+  ar: المثير التمييزي (SD)
+  def_en: "The instruction or cue that signals a response can be reinforced, such as \"What animal?\" in a teaching trial."
+  def_ar: "التعليمة أو الإشارة التي تدلّ على أن الاستجابة قد تُعزَّز، مثل «ما هذا الحيوان؟» في محاولة تعليمية."
+  post: discrete-trial-training
+- id: intertrial-interval
+  en: Intertrial interval
+  ar: الفاصل بين المحاولات
+  def_en: "The short pause between the end of one teaching trial and the start of the next."
+  def_ar: "الوقفة القصيرة بين نهاية محاولة تعليمية وبداية المحاولة التالية."
+  post: discrete-trial-training
+- id: behavioral-skills-training
+  en: Behavioral skills training (BST)
+  ar: التدريب على المهارات السلوكية (BST)
+  def_en: "A training method that uses instructions, modeling, rehearsal and feedback."
+  def_ar: "طريقة تدريب تستخدم التعليمات والنمذجة والتمرين والتغذية الراجعة."
+  post: discrete-trial-training
+- id: concentrated-supervised-fieldwork
+  en: Concentrated supervised fieldwork
+  ar: التدريب الميداني المكثّف تحت الإشراف
+  def_en: "A BACB fieldwork option with a higher share of supervision that requires fewer total hours than standard supervised fieldwork."
+  def_ar: "خيار للتدريب الميداني لدى BACB بنسبة إشراف أعلى، ويتطلّب ساعات إجمالية أقل من التدريب الميداني العادي."
+  post: bcaba-vs-bcba
+- id: incidental-teaching
+  en: Incidental teaching
+  ar: التعليم العَرَضي
+  def_en: "A naturalistic method in which skills such as language are taught during naturally occurring interactions, often started by the learner."
+  def_ar: "أسلوب طبيعي تُعلَّم فيه مهارات مثل اللغة أثناء التفاعلات الطبيعية، وكثيراً ما يبدؤها المتعلّم."
+  post: natural-environment-teaching
+- id: natural-reinforcement
+  en: Natural reinforcement
+  ar: التعزيز الطبيعي
+  def_en: "A consequence directly related to the learner's goal, such as getting the car after saying \"car.\""
+  def_ar: "نتيجة مرتبطة مباشرةً بهدف المتعلّم، مثل الحصول على السيارة بعد قول «سيارة»."
+  post: natural-environment-teaching
