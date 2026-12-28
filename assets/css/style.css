@@ -274,7 +274,7 @@ section[id] { scroll-margin-top: 72px; }
 .contact-card .btn-primary:hover { background: #FFFFFF; }
 .contact-card .btn-ghost { color: #F4F1EA; border-color: rgba(244, 241, 234, .4); }
 .contact-card .btn-ghost:hover { color: #FFFFFF; border-color: #FFFFFF; }
-.contact-email { color: rgba(244, 241, 234, .8); text-align: center; font-size: .9rem; word-break: break-all; }
+.contact-email { color: rgba(244, 241, 234, .8); text-align: center; font-size: clamp(.7rem, 3.4vw, .9rem); word-break: break-all; }
 .social { display: flex; flex-wrap: wrap; gap: 10px; }
 .social a { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); color: var(--muted); text-decoration: none; transition: color .2s, border-color .2s, transform .2s; }
 .social a:hover { color: var(--sage); border-color: var(--sage); transform: translateY(-2px); }
