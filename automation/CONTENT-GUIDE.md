@@ -1,6 +1,6 @@
 # ABA Notes: content guide
 
-The rules every article on husseinhusseinmostafa.work follows, whether written by Hussein or drafted by the weekly automation. If a draft breaks a rule, fix it or drop it.
+The rules every article on husseinhusseinmostafa.work follows, whether written by Hussein or drafted by the monthly automation. If a draft breaks a rule, fix it or drop it.
 
 ## Who is writing, and to whom
 
@@ -54,7 +54,7 @@ title: "What Is Applied Behavior Analysis (ABA)?"
 description: "A plain-language introduction to Applied Behavior Analysis: what it is, where it is used, and what the research says, with sources."
 topic: basics            # basics | rbt | families | career | journey
 ref: what-is-aba         # same value in the English and Arabic versions
-date: 2026-12-07 08:30:00   # Atlanta time; the site publishes it on that morning
+date: 2026-12-07 08:30:00   # Atlanta time; the page opens by direct link once uploaded, lists show it from this date
 image: /assets/img/cards/what-is-aba-en.png
 reviewed: 2026-12-04     # the day Hussein approved it
 takeaways:
@@ -106,7 +106,7 @@ Keep it under 1,000 characters. No medical claims, no emojis beyond one at most.
 
 ## Lessons learned (read before writing; keep it short)
 
-Rules that came from Hussein's feedback or from problems in earlier weeks. Add a new dated line whenever Hussein asks for a change or a problem is likely to repeat; merge or delete lines that no longer apply. Keep the list under 25 lines.
+Rules that came from Hussein's feedback or from problems in earlier runs. Add a new dated line whenever Hussein asks for a change or a problem is likely to repeat; merge or delete lines that no longer apply. Keep the list under 25 lines.
 
 - 2026-12-03: LinkedIn posts are entirely in English and link only to the English article; the Arabic version is reached from the site's language switch.
 - 2026-12-03: No AI-assistance or "reviewed by" line on articles.
@@ -115,3 +115,5 @@ Rules that came from Hussein's feedback or from problems in earlier weeks. Add a
 - 2026-12-17: Cite papers by their PMC link (pmc.ncbi.nlm.nih.gov), not pubmed.ncbi.nlm.nih.gov: PubMed pages return HTTP 203 (a bot check) to curl and fail the 200 check. If a paper has no PMC copy, use another source.
 - 2026-12-28: A 200 from a PMC link is not proof the paper is readable, because PMC answers curl with a bot-check page. Read the paper through NCBI's API (eutils efetch, db=pmc) and confirm `pmc-status-live` is yes and `pmc-status-embargo` is no; skip embargoed papers. Never solve the bot check.
 - 2026-12-17: If a GitHub upload commit hangs or the page errors, run `git fetch` and check origin/main before retrying; a slow commit can still land, and a retry then makes a duplicate commit.
+- 2026-12-28: One article every other day, on odd days of the month (1 to 29), 15 a month. Read publish dates from the `date:` line, not from file names; three January files keep an older date in their name.
+- 2026-12-28: Hussein removed the social media accounts from the site. Articles and pages give only the email and phone for contact; never link to LinkedIn, Instagram or Facebook profiles.

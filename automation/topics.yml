@@ -1,6 +1,6 @@
-# Topic backlog for the weekly automation.
+# Topic backlog for the monthly automation.
 # status: planned -> scheduled (set publish date when approved and uploaded).
-# The automation picks the next planned topics, mixing categories through the week.
+# The automation picks the next planned topics, mixing categories through the month.
 - {id: what-is-aba, topic: basics, en: "What is Applied Behavior Analysis (ABA)?", ar: "ما هو تحليل السلوك التطبيقي (ABA)؟", status: scheduled, date: 2026-12-04}
 - {id: what-is-an-rbt, topic: rbt, en: "What a Registered Behavior Technician (RBT) does", ar: "ماذا يفعل فني السلوك المسجَّل (RBT)؟", status: scheduled, date: 2026-12-05}
 - {id: abc-model, topic: basics, en: "The ABC model: antecedent, behavior, consequence", ar: "نموذج ABC: المثير السابق والسلوك والنتيجة", status: scheduled, date: 2026-12-06}
@@ -26,9 +26,9 @@
 - {id: evidence-based-practice, topic: families, en: "What \"evidence-based\" means in ABA", ar: "ماذا يعني «قائم على الأدلة» في ABA", status: scheduled, date: 2026-12-30}
 - {id: prompting-and-fading, topic: rbt, en: "Prompts and prompt fading", ar: "التلقين والسحب التدريجي للتلقين", status: scheduled, date: 2026-12-31}
 - {id: generalization-maintenance, topic: basics, en: "Generalization and maintenance of skills", ar: "تعميم المهارات والمحافظة عليها", status: scheduled, date: 2027-01-01}
-- {id: rbt-exam, topic: career, en: "How the RBT exam works", ar: "كيف يسير اختبار RBT", status: scheduled, date: 2027-01-02}
-- {id: task-analysis-chaining, topic: rbt, en: "Task analysis and chaining", ar: "تحليل المهمة والتسلسل", status: scheduled, date: 2027-01-03}
-- {id: bilingual-families, topic: families, en: "Bilingual families and therapy: what research says about home language", ar: "الأسر ثنائية اللغة والعلاج: ماذا تقول الأبحاث عن لغة البيت", status: scheduled, date: 2027-01-04}
+- {id: rbt-exam, topic: career, en: "How the RBT exam works", ar: "كيف يسير اختبار RBT", status: scheduled, date: 2027-01-03}
+- {id: task-analysis-chaining, topic: rbt, en: "Task analysis and chaining", ar: "تحليل المهمة والتسلسل", status: scheduled, date: 2027-01-05}
+- {id: bilingual-families, topic: families, en: "Bilingual families and therapy: what research says about home language", ar: "الأسر ثنائية اللغة والعلاج: ماذا تقول الأبحاث عن لغة البيت", status: scheduled, date: 2027-01-07}
 - {id: stimulus-control, topic: basics, en: "Stimulus control and discriminative stimuli", ar: "ضبط المثير والمثيرات التمييزية", status: planned}
 - {id: token-economies, topic: rbt, en: "Token economies", ar: "نظام الرموز (الاقتصاد الرمزي)", status: planned}
 - {id: objective-session-notes, topic: rbt, en: "Writing objective session notes", ar: "كتابة ملاحظات الجلسة بموضوعية", status: planned}
@@ -36,3 +36,31 @@
 - {id: rbt-ethics, topic: rbt, en: "RBT ethics basics: confidentiality and social media", ar: "أساسيات أخلاقيات RBT: السرية ووسائل التواصل", status: planned}
 - {id: rbt-supervision, topic: rbt, en: "How RBT supervision works", ar: "كيف يعمل الإشراف على RBT", status: planned}
 - {id: aba-glossary-week, topic: basics, en: "10 ABA terms every beginner should know", ar: "10 مصطلحات في ABA يحتاجها كل مبتدئ", status: planned}
+- {id: shaping, topic: basics, en: "Shaping: teaching in small steps", ar: "التشكيل: التعليم بخطوات صغيرة", status: planned}
+- {id: pairing-rapport, topic: rbt, en: "Pairing: building rapport before teaching", ar: "بناء العلاقة (Pairing) قبل التعليم", status: planned}
+- {id: who-is-on-the-team, topic: families, en: "Who is on an ABA team?", ar: "من هم أعضاء فريق ABA؟", status: planned}
+- {id: schedules-of-reinforcement, topic: basics, en: "Schedules of reinforcement explained", ar: "شرح جداول التعزيز", status: planned}
+- {id: rbt-job-settings, topic: career, en: "Where RBTs work: home, clinic, school and community", ar: "أين يعمل فني السلوك: البيت والمركز والمدرسة والمجتمع", status: planned}
+- {id: differential-reinforcement, topic: rbt, en: "Differential reinforcement: DRA, DRI, DRO and DRL", ar: "التعزيز التفاضلي: DRA وDRI وDRO وDRL", status: planned}
+- {id: assent, topic: families, en: "Assent: the learner's right to say no", ar: "الموافقة الشخصية (Assent): حق المتعلّم في أن يقول لا", status: planned}
+- {id: respondent-vs-operant, topic: basics, en: "Respondent vs. operant behavior", ar: "السلوك الاستجابي والسلوك الإجرائي", status: planned}
+- {id: behavior-skills-training, topic: rbt, en: "Behavioral skills training (BST)", ar: "التدريب على المهارات السلوكية (BST)", status: planned}
+- {id: bcba-fieldwork, topic: career, en: "Supervised fieldwork for BCBA candidates", ar: "الخبرة الميدانية تحت الإشراف لمرشّحي BCBA", status: planned}
+- {id: verbal-behavior, topic: basics, en: "Verbal behavior: mands, tacts and intraverbals", ar: "السلوك اللفظي: الطلب والتسمية والحوار", status: planned}
+- {id: interobserver-agreement, topic: rbt, en: "Interobserver agreement (IOA)", ar: "الاتفاق بين الملاحظين (IOA)", status: planned}
+- {id: aac-basics, topic: families, en: "AAC: ways to communicate beyond speech", ar: "التواصل المعزّز والبديل (AAC): طرق للتواصل غير الكلام", status: planned}
+- {id: functional-behavior-assessment, topic: basics, en: "What is a functional behavior assessment (FBA)?", ar: "ما هو التقييم الوظيفي للسلوك (FBA)؟", status: planned}
+- {id: behavior-plan-parts, topic: rbt, en: "The parts of a behavior plan an RBT reads", ar: "أجزاء خطة السلوك التي يقرأها فني السلوك", status: planned}
+- {id: keeping-rbt-certification, topic: career, en: "Keeping the RBT certification: renewal basics", ar: "الحفاظ على شهادة RBT: أساسيات التجديد", status: planned}
+- {id: conditioned-reinforcers, topic: basics, en: "Conditioned and unconditioned reinforcers", ar: "المعزّزات الشرطية وغير الشرطية", status: planned}
+- {id: treatment-integrity, topic: rbt, en: "Treatment integrity: following the plan as written", ar: "سلامة التنفيذ: اتباع الخطة كما كُتبت", status: planned}
+- {id: working-with-interpreters, topic: families, en: "Working with an interpreter in therapy meetings", ar: "العمل مع مترجم في اجتماعات العلاج", status: planned}
+- {id: history-of-aba, topic: basics, en: "A short history of behavior analysis", ar: "تاريخ مختصر لتحليل السلوك", status: planned}
+- {id: error-correction, topic: rbt, en: "Error correction in teaching sessions", ar: "تصحيح الأخطاء في جلسات التعليم", status: planned}
+- {id: rbt-test-content-outline, topic: career, en: "What the RBT Test Content Outline covers", ar: "ماذا يغطّي مخطط محتوى اختبار RBT", status: planned}
+- {id: single-case-designs, topic: basics, en: "How ABA studies work: single-case designs", ar: "كيف تعمل أبحاث ABA: تصاميم الحالة الواحدة", status: planned}
+- {id: incidental-teaching, topic: rbt, en: "Incidental teaching explained", ar: "شرح التعليم العرضي", status: planned}
+- {id: autism-screening, topic: families, en: "Milestones and autism screening: what official guides say", ar: "مراحل النمو والكشف المبكر عن التوحد: ماذا تقول الأدلة الرسمية", status: planned}
+- {id: social-validity, topic: basics, en: "Social validity: does the change matter to the person?", ar: "الصدق الاجتماعي: هل يهمّ التغيير الشخص نفسه؟", status: planned}
+- {id: permanent-product, topic: rbt, en: "Permanent product recording", ar: "قياس الناتج الدائم", status: planned}
+- {id: cultural-responsiveness, topic: families, en: "Cultural responsiveness in ABA", ar: "مراعاة الثقافة في خدمات ABA", status: planned}
