@@ -423,3 +423,123 @@
   def_en: "A consequence directly related to the learner's goal, such as getting the car after saying \"car.\""
   def_ar: "نتيجة مرتبطة مباشرةً بهدف المتعلّم، مثل الحصول على السيارة بعد قول «سيارة»."
   post: natural-environment-teaching
+- id: motivating-operation
+  en: Motivating operation (MO)
+  ar: العملية الدافعة (MO)
+  def_en: "An event or condition that changes the value of a consequence and the current likelihood of behavior that has produced it before."
+  def_ar: "حدث أو ظرف يغيّر قيمة نتيجة معيّنة، ويغيّر الاحتمال الحالي للسلوك الذي أدّى إليها من قبل."
+  post: motivating-operations
+- id: establishing-operation
+  en: Establishing operation (EO)
+  ar: العملية المؤسِّسة (EO)
+  def_en: "The older term for events that momentarily change how reinforcing something is; motivating operation was later suggested as a broader term."
+  def_ar: "المصطلح الأقدم للأحداث التي تغيّر مؤقتاً مدى تعزيز شيء ما، ثم اقتُرح بعده مصطلح «العملية الدافعة» الأوسع."
+  post: motivating-operations
+- id: satiation-deprivation
+  en: Satiation and deprivation
+  ar: الإشباع والحرمان
+  def_en: "Having had plenty of something recently (satiation) or having gone without it (deprivation), either of which can change how well it works as a reinforcer."
+  def_ar: "الحصول على وفرة من شيء مؤخراً (الإشباع) أو البقاء دونه مدة (الحرمان)، وكلاهما قد يغيّر مدى فعاليته معزّزاً."
+  post: motivating-operations
+- id: evidence-based-practice
+  en: Evidence-based practice
+  ar: الممارسة القائمة على الأدلة
+  def_en: "A way of making professional decisions that combines the best available research, the client's values and context, and clinical expertise."
+  def_ar: "طريقة لاتخاذ القرار المهني تجمع بين أفضل الأبحاث المتاحة، وقيم المستفيد وظروفه، والخبرة المهنية."
+  post: evidence-based-practice
+- id: single-case-design
+  en: Single-case design
+  ar: تصميم الحالة الفردية
+  def_en: "A type of study that measures the same person's behavior repeatedly under different conditions, usually with a small number of participants."
+  def_ar: "نوع من الدراسات يقيس سلوك الشخص نفسه مراراً في ظروف مختلفة، ويشارك فيه عادةً عدد قليل من الأشخاص."
+  post: evidence-based-practice
+- id: prompt-fading
+  en: Prompt fading
+  ar: السحب التدريجي للتلقين
+  def_en: "Gradually reducing help so that a learner comes to respond independently."
+  def_ar: "تقليل المساعدة شيئاً فشيئاً حتى يستجيب المتعلّم باستقلالية."
+  post: prompting-and-fading
+- id: prompt-dependence
+  en: Prompt dependence
+  ar: الاعتماد على التلقين
+  def_en: "When a learner relies on help instead of responding on their own, which can happen if prompts are not faded appropriately."
+  def_ar: "اعتماد المتعلّم على المساعدة بدلاً من الاستجابة بنفسه، وقد يحدث إذا لم يُسحب التلقين بشكل مناسب."
+  post: prompting-and-fading
+- id: least-to-most-prompting
+  en: Least-to-most prompting
+  ar: التلقين من الأقل إلى الأكثر
+  def_en: "A prompting procedure that starts with a chance to respond without help and adds more help only as needed."
+  def_ar: "إجراء تلقين يبدأ بفرصة للاستجابة دون مساعدة، ثم تزداد المساعدة عند الحاجة فقط."
+  post: prompting-and-fading
+- id: most-to-least-prompting
+  en: Most-to-least prompting
+  ar: التلقين من الأكثر إلى الأقل
+  def_en: "A prompting procedure that starts with more help and reduces it as the learner succeeds."
+  def_ar: "إجراء تلقين يبدأ بمساعدة أكبر تقلّ كلما نجح المتعلّم."
+  post: prompting-and-fading
+- id: maintenance
+  en: Maintenance
+  ar: المحافظة على المهارة
+  def_en: "When a learned skill continues over time after teaching has ended or been reduced."
+  def_ar: "استمرار المهارة المتعلَّمة مع الوقت بعد انتهاء التعليم أو تقليله."
+  post: generalization-maintenance
+- id: train-and-hope
+  en: Train and hope
+  ar: درّب وتمنَّ
+  def_en: "Stokes and Baer's (1977) name for teaching a skill without planning for generalization and then checking whether it happens."
+  def_ar: "وصف ستوكس وباير (1977) لتعليم مهارة دون التخطيط لتعميمها، ثم التحقّق مما إذا كان التعميم قد حدث."
+  post: generalization-maintenance
+- id: programming-common-stimuli
+  en: Programming common stimuli
+  ar: برمجة المثيرات المشتركة
+  def_en: "Bringing people, materials or other parts of the learner's everyday environment into teaching to support generalization."
+  def_ar: "إدخال أشخاص أو أدوات أو عناصر أخرى من بيئة المتعلّم اليومية في التعليم لدعم التعميم."
+  post: generalization-maintenance
+- id: test-content-outline
+  en: Test content outline
+  ar: مخطط محتوى الاختبار
+  def_en: "The BACB document that lists the content areas and tasks a certification exam covers."
+  def_ar: "وثيقة من BACB تحدّد المجالات والمهام التي يغطّيها اختبار الشهادة."
+  post: rbt-exam
+- id: modified-angoff-method
+  en: Modified Angoff method
+  ar: طريقة أنجوف المعدّلة
+  def_en: "A way of setting an exam's passing score in which a panel of subject matter experts defines a fixed standard."
+  def_ar: "طريقة لتحديد درجة النجاح في الاختبار، تضع فيها لجنة من الخبراء معياراً ثابتاً."
+  post: rbt-exam
+- id: behavior-chain
+  en: Behavior chain
+  ar: السلسلة السلوكية
+  def_en: "A sequence of steps in which finishing one step is the cue for the next."
+  def_ar: "تتابُع من الخطوات يكون فيه إتمام كل خطوة إشارةً لبدء التالية."
+  post: task-analysis-chaining
+- id: forward-chaining
+  en: Forward chaining
+  ar: التسلسل الأمامي
+  def_en: "Teaching the first step of a skill first, then adding the following steps one at a time."
+  def_ar: "تعليم الخطوة الأولى من المهارة أولاً، ثم إضافة الخطوات التالية واحدة تلو الأخرى."
+  post: task-analysis-chaining
+- id: backward-chaining
+  en: Backward chaining
+  ar: التسلسل الخلفي
+  def_en: "Teaching the last step of a skill first, then the step before it, moving toward the beginning."
+  def_ar: "تعليم الخطوة الأخيرة من المهارة أولاً، ثم التي تسبقها، رجوعاً نحو البداية."
+  post: task-analysis-chaining
+- id: total-task-presentation
+  en: Total task presentation
+  ar: تقديم المهمة كاملة
+  def_en: "Practicing the whole sequence of steps every time, with help on any step that needs it."
+  def_ar: "التدرّب على سلسلة الخطوات كلها في كل مرة، مع المساعدة في أي خطوة تحتاج إلى ذلك."
+  post: task-analysis-chaining
+- id: heritage-language
+  en: Heritage language
+  ar: لغة الأسرة الموروثة
+  def_en: "A language a family uses or passes on at home that is different from the main language of the wider community."
+  def_ar: "لغة تستخدمها الأسرة أو تنقلها لأبنائها في البيت، وتختلف عن اللغة السائدة في المجتمع المحيط."
+  post: bilingual-families
+- id: bilingual-exposure
+  en: Bilingual exposure
+  ar: التعرّض ثنائي اللغة
+  def_en: "Regularly hearing or using two languages, for example one at home and another at school."
+  def_ar: "سماع لغتين أو استخدامهما بانتظام، مثل لغة في البيت وأخرى في المدرسة."
+  post: bilingual-families
