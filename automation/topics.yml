@@ -22,13 +22,13 @@
 - {id: discrete-trial-training, topic: rbt, en: "Discrete Trial Training (DTT) explained", ar: "شرح التدريب بالمحاولات المنفصلة (DTT)", status: scheduled, date: 2026-12-22}
 - {id: bcaba-vs-bcba, topic: career, en: "BCaBA vs. BCBA: what's the difference?", ar: "ما الفرق بين BCaBA وBCBA؟", status: scheduled, date: 2026-12-23}
 - {id: natural-environment-teaching, topic: rbt, en: "Natural Environment Teaching (NET)", ar: "التعليم في البيئة الطبيعية (NET)", status: scheduled, date: 2026-12-24}
-- {id: motivating-operations, topic: basics, en: "Motivating operations: why motivation changes", ar: "العمليات الدافعة: لماذا يتغيّر الدافع", status: planned}
-- {id: evidence-based-practice, topic: families, en: "What \"evidence-based\" means in ABA", ar: "ماذا يعني «قائم على الأدلة» في ABA", status: planned}
-- {id: prompting-and-fading, topic: rbt, en: "Prompts and prompt fading", ar: "التلقين والسحب التدريجي للتلقين", status: planned}
-- {id: generalization-maintenance, topic: basics, en: "Generalization and maintenance of skills", ar: "تعميم المهارات والمحافظة عليها", status: planned}
-- {id: rbt-exam, topic: career, en: "How the RBT exam works", ar: "كيف يسير اختبار RBT", status: planned}
-- {id: task-analysis-chaining, topic: rbt, en: "Task analysis and chaining", ar: "تحليل المهمة والتسلسل", status: planned}
-- {id: bilingual-families, topic: families, en: "Bilingual families and therapy: what research says about home language", ar: "الأسر ثنائية اللغة والعلاج: ماذا تقول الأبحاث عن لغة البيت", status: planned}
+- {id: motivating-operations, topic: basics, en: "Motivating operations: why motivation changes", ar: "العمليات الدافعة: لماذا يتغيّر الدافع", status: scheduled, date: 2026-12-29}
+- {id: evidence-based-practice, topic: families, en: "What \"evidence-based\" means in ABA", ar: "ماذا يعني «قائم على الأدلة» في ABA", status: scheduled, date: 2026-12-30}
+- {id: prompting-and-fading, topic: rbt, en: "Prompts and prompt fading", ar: "التلقين والسحب التدريجي للتلقين", status: scheduled, date: 2026-12-31}
+- {id: generalization-maintenance, topic: basics, en: "Generalization and maintenance of skills", ar: "تعميم المهارات والمحافظة عليها", status: scheduled, date: 2027-01-01}
+- {id: rbt-exam, topic: career, en: "How the RBT exam works", ar: "كيف يسير اختبار RBT", status: scheduled, date: 2027-01-02}
+- {id: task-analysis-chaining, topic: rbt, en: "Task analysis and chaining", ar: "تحليل المهمة والتسلسل", status: scheduled, date: 2027-01-03}
+- {id: bilingual-families, topic: families, en: "Bilingual families and therapy: what research says about home language", ar: "الأسر ثنائية اللغة والعلاج: ماذا تقول الأبحاث عن لغة البيت", status: scheduled, date: 2027-01-04}
 - {id: stimulus-control, topic: basics, en: "Stimulus control and discriminative stimuli", ar: "ضبط المثير والمثيرات التمييزية", status: planned}
 - {id: token-economies, topic: rbt, en: "Token economies", ar: "نظام الرموز (الاقتصاد الرمزي)", status: planned}
 - {id: objective-session-notes, topic: rbt, en: "Writing objective session notes", ar: "كتابة ملاحظات الجلسة بموضوعية", status: planned}
