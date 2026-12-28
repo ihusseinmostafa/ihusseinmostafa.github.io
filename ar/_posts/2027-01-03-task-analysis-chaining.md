@@ -3,7 +3,7 @@ title: "تحليل المهمة والتسلسل في ABA خطوة بخطوة"
 description: "ما معنى تحليل المهمة والتسلسل في تحليل السلوك التطبيقي، وما الفرق بين التسلسل الأمامي والخلفي وتقديم المهمة كاملة، وماذا تقول الأبحاث، مع مثال غسل اليدين."
 topic: rbt
 ref: task-analysis-chaining
-date: 2027-01-03 08:30:00
+date: 2027-01-05 08:30:00
 image: /assets/img/cards/task-analysis-chaining-ar.png
 reviewed: 2026-12-28
 takeaways:

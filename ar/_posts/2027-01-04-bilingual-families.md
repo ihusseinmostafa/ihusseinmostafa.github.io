@@ -3,7 +3,7 @@ title: "التوحد وثنائية اللغة: هل نتحدث العربية �
 description: "هل يؤخّر الحديث بلغتين في البيت كلام الطفل ذي التوحد؟ ماذا تقول الدراسات والمصادر الصحية الأمريكية عن لغة البيت وثنائية اللغة، وما حدود هذه الأبحاث حتى الآن."
 topic: families
 ref: bilingual-families
-date: 2027-01-04 08:30:00
+date: 2027-01-07 08:30:00
 image: /assets/img/cards/bilingual-families-ar.png
 reviewed: 2026-12-28
 takeaways:
