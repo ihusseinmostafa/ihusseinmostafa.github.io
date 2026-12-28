@@ -36,4 +36,4 @@ There are far fewer ABA resources in Arabic than in English. Many Arabic-speakin
 
 I'm a student. Nothing here is clinical advice. If you're looking for services for your child or a family member, please talk to a BCBA.
 
-Thanks for reading. If you're on a similar path, or you work in the field and have advice for someone just starting, I'd love to hear from you on [LinkedIn](https://www.linkedin.com/in/ihusseinmostafa/) or by [email](mailto:husseinmostafa@husseinhusseinmostafa.work).
+Thanks for reading. If you're on a similar path, or you work in the field and have advice for someone just starting, I'd love to hear from you by [email](mailto:husseinmostafa@husseinhusseinmostafa.work).

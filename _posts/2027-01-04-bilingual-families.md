@@ -3,7 +3,7 @@ title: "Bilingual Families and Autism: What Research Says"
 description: "Does speaking two languages at home hold back an autistic child? What studies and U.S. health sources say, and where the research is still limited."
 topic: families
 ref: bilingual-families
-date: 2027-01-04 08:30:00
+date: 2027-01-07 08:30:00
 image: /assets/img/cards/bilingual-families-en.png
 reviewed: 2026-12-28
 takeaways:

@@ -3,7 +3,7 @@ title: "Task Analysis and Chaining in ABA, Step by Step"
 description: "What task analysis and chaining mean in ABA, how forward, backward and total task chaining differ, what research says, and a simple handwashing example."
 topic: rbt
 ref: task-analysis-chaining
-date: 2027-01-03 08:30:00
+date: 2027-01-05 08:30:00
 image: /assets/img/cards/task-analysis-chaining-en.png
 reviewed: 2026-12-28
 takeaways:
