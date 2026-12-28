@@ -13,7 +13,7 @@ Each article is written in English at {{ site.url }}/blog/SLUG/ and has an Arabi
 - [ABA glossary, English and Arabic]({{ site.url }}/glossary/): plain-language definitions of common ABA terms with their Arabic equivalents.
 - [Free books and guides]({{ site.url }}/books/): free, legal books, official BACB guides and classic papers, with short summaries.
 - [About the author]({{ site.url }}/about/)
-{% for tp in site.data.library %}{% assign items = site.posts | where: "lang", "en" | where: "topic", tp.slug %}{% if items.size > 0 %}
+{% for tp in site.data.library %}{% assign items = site.posts | where: "lang", "en" | where: "topic", tp.slug | where_exp: "p", "p.date <= site.time" %}{% if items.size > 0 %}
 ## {{ tp.en.name }}
 {% for p in items %}- [{{ p.title }}]({{ site.url }}{{ p.url }}): {{ p.description }}
 {% endfor %}{% endif %}{% endfor %}

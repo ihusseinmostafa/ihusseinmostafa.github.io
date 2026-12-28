@@ -14,16 +14,9 @@ contact:
   email: husseinmostafa@husseinhusseinmostafa.work
   phone: "+1 (678) 699-2717"
   phone_link: "+16786992717"
-  linkedin: "https://www.linkedin.com/in/ihusseinmostafa/"
-  instagram: "https://www.instagram.com/ihusseinmostafa/"
-  facebook: "https://www.facebook.com/ihusseinmostafa/"
 
 social:
   name: Hussein Mostafa
-  links:
-    - "https://www.linkedin.com/in/ihusseinmostafa/"
-    - "https://www.instagram.com/ihusseinmostafa/"
-    - "https://www.facebook.com/ihusseinmostafa/"
 
 markdown: kramdown
 kramdown:
@@ -36,7 +29,10 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
-future: false
+# Article pages are built as soon as they are uploaded, so a direct link (LinkedIn) always works.
+# Every list (home, blog, library, glossary, related posts, feed.xml, sitemap.xml, llms.txt)
+# hides an article until its date with: where_exp: "p", "p.date <= site.time"
+future: true
 
 exclude:
   - automation

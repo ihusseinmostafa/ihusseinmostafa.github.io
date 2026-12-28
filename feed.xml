@@ -1,0 +1,37 @@
+---
+layout: null
+permalink: /feed.xml
+---
+<?xml version="1.0" encoding="utf-8"?>
+{%- comment %} Replaces the jekyll-feed file so that articles stay out of the feed until their date. {% endcomment %}
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ site.lang }}">
+  <generator uri="https://jekyllrb.com/" version="{{ jekyll.version }}">Jekyll</generator>
+  <link href="{{ page.url | absolute_url }}" rel="self" type="application/atom+xml" />
+  <link href="{{ '/' | absolute_url }}" rel="alternate" type="text/html" hreflang="{{ site.lang }}" />
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <id>{{ page.url | absolute_url | xml_escape }}</id>
+  <title type="html">{{ site.title | smartify | xml_escape }}</title>
+  <subtitle>{{ site.description | xml_escape }}</subtitle>
+  <author><name>{{ site.author.name | xml_escape }}</name></author>
+  {%- assign published = site.posts | where_exp: "p", "p.date <= site.time" | sort: "date" | reverse %}
+  {%- for post in published limit: 10 %}
+  {%- assign post_title = post.title | smartify | strip_html | normalize_whitespace | xml_escape %}
+  <entry xml:lang="{{ post.lang }}">
+    <title type="html">{{ post_title }}</title>
+    <link href="{{ post.url | absolute_url }}" rel="alternate" type="text/html" title="{{ post_title }}" />
+    <published>{{ post.date | date_to_xmlschema }}</published>
+    <updated>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</updated>
+    <id>{{ post.id | absolute_url | xml_escape }}</id>
+    <content type="html" xml:base="{{ post.url | absolute_url | xml_escape }}"><![CDATA[{{ post.content | strip }}]]></content>
+    <author><name>{{ site.author.name | xml_escape }}</name></author>
+    {%- if post.description %}
+    <summary type="html"><![CDATA[{{ post.description | strip_html | normalize_whitespace }}]]></summary>
+    {%- endif %}
+    {%- assign post_image = post.image.path | default: post.image %}
+    {%- if post_image %}
+    <media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="{{ post_image | absolute_url | xml_escape }}" />
+    <media:content medium="image" url="{{ post_image | absolute_url | xml_escape }}" xmlns:media="http://search.yahoo.com/mrss/" />
+    {%- endif %}
+  </entry>
+  {%- endfor %}
+</feed>

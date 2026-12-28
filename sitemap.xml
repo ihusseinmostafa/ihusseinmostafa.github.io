@@ -1,0 +1,21 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{%- comment %} Replaces the jekyll-sitemap file so that articles stay out of the sitemap until their date. {% endcomment %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {%- assign published = site.posts | where_exp: "p", "p.date <= site.time" | where_exp: "p", "p.sitemap != false" %}
+  {%- for post in published %}
+  <url>
+    <loc>{{ post.url | absolute_url | xml_escape }}</loc>
+    <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
+  </url>
+  {%- endfor %}
+  {%- assign listed = site.html_pages | where_exp: "d", "d.sitemap != false" | where_exp: "d", "d.url != '/404.html'" %}
+  {%- for d in listed %}
+  <url>
+    <loc>{{ d.url | replace: '/index.html', '/' | absolute_url | xml_escape }}</loc>
+  </url>
+  {%- endfor %}
+</urlset>
