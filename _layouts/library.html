@@ -17,7 +17,7 @@ layout: default
 <section class="library">
   <div class="wrap narrow">
     {%- for tp in site.data.library %}
-    {%- assign items = site.posts | where: "lang", page.lang | where: "topic", tp.slug %}
+    {%- assign items = site.posts | where: "lang", page.lang | where: "topic", tp.slug | where_exp: "p", "p.date <= site.time" %}
     <section class="lib-topic" id="{{ tp.slug }}">
       <div class="lib-head">
         <h2>{{ tp[page.lang].name }}</h2>

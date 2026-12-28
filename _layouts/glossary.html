@@ -23,7 +23,7 @@ layout: default
         <dd>
           {% if page.lang == "ar" %}{{ g.def_ar }}{% else %}{{ g.def_en }}{% endif %}
           {%- if g.post %}
-          {%- assign gp = site.posts | where: "ref", g.post | where: "lang", page.lang | first %}
+          {%- assign gp = site.posts | where: "ref", g.post | where: "lang", page.lang | where_exp: "p", "p.date <= site.time" | first %}
           {%- if gp %} <a href="{{ gp.url | relative_url }}">{{ t.glossary_read }}</a>{% endif %}
           {%- endif %}
         </dd>

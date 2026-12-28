@@ -4,7 +4,7 @@ layout: default
 {%- assign t = site.data.i18n[page.lang] -%}
 {%- assign lang = page.lang -%}
 {%- assign ph = site.data.photos -%}
-{%- assign all_posts = site.posts | where: "lang", lang -%}
+{%- assign all_posts = site.posts | where: "lang", lang | where_exp: "p", "p.date <= site.time" -%}
 <section class="hero">
   <div class="hero-bg" aria-hidden="true">
     <span class="blob blob-1"></span>

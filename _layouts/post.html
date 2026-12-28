@@ -75,7 +75,6 @@ layout: default
         <strong>{{ t.name }}</strong>
         <p>{{ t.author_bio }}</p>
         <div class="author-links">
-          {% include social-links.html %}
           <a href="mailto:{{ site.contact.email }}">{{ t.email_btn }}</a>
         </div>
       </div>
@@ -84,7 +83,7 @@ layout: default
   </footer>
 </article>
 
-{%- assign others = site.posts | where: "lang", page.lang | where_exp: "p", "p.url != page.url" %}
+{%- assign others = site.posts | where: "lang", page.lang | where_exp: "p", "p.url != page.url" | where_exp: "p", "p.date <= site.time" %}
 {%- if page.topic %}
 {%- assign same = others | where: "topic", page.topic %}
 {%- if same.size > 0 %}{% assign others = same %}{% endif %}
